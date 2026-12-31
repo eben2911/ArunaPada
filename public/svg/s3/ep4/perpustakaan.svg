@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" width="520" height="360" role="img" aria-label="Ruang Perpustakaan Hangat dengan Rak Penuh Buku Cerita">
+<rect x="16" y="16" width="488" height="328" rx="34" fill="#FFF7EB" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="18" y="286" width="484" height="56" rx="18" fill="#E6DBC8"/>
+    <!-- Rak buku kayu besar di tengah -->
+    <rect x="92" y="64" width="336" height="232" rx="22" fill="#C9A88A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="110" y="84" width="300" height="58" rx="10" fill="#FFF8EE" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="110" y="156" width="300" height="58" rx="10" fill="#FFF8EE" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="110" y="228" width="300" height="54" rx="10" fill="#FFF8EE" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Deretan buku cerita pastel baris 1 -->
+    <rect x="122" y="96" width="24" height="46" rx="5" fill="#E89D93" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="150" y="92" width="26" height="50" rx="5" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="100" width="24" height="42" rx="5" fill="#9CC5E3" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="208" y="94" width="26" height="48" rx="5" fill="#B8D8BA" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="242" y="96" width="26" height="46" rx="5" fill="#C7B8DE" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="274" y="92" width="24" height="50" rx="5" fill="#F6A992" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="304" y="98" width="28" height="44" rx="5" fill="#9CC5E3" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="338" y="94" width="24" height="48" rx="5" fill="#E89D93" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="368" y="98" width="26" height="44" rx="5" fill="#B8D8BA" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Deretan buku cerita pastel baris 2 -->
+    <rect x="126" y="168" width="26" height="46" rx="5" fill="#B8D8BA" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="158" y="164" width="24" height="50" rx="5" fill="#F6A992" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="188" y="170" width="28" height="44" rx="5" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="224" y="164" width="24" height="50" rx="5" fill="#9CC5E3" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="256" y="168" width="26" height="46" rx="5" fill="#E89D93" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="290" y="166" width="26" height="48" rx="5" fill="#C7B8DE" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="324" y="170" width="24" height="44" rx="5" fill="#B8D8BA" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="356" y="164" width="28" height="50" rx="5" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Buku cerita terbuka hangat di rak bawah -->
+    <path d="M 196 276 Q 228 258 260 274 Q 292 258 324 276 L 324 242 Q 292 228 260 244 Q 228 228 196 242 Z" fill="#FDFBF7" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="260" y1="244" x2="260" y2="274" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

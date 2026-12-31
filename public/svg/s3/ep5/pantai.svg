@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 360" width="540" height="360" role="img" aria-label="Pantai Berpasir Krem Hangat dengan Ombak Pastel dan Langit Tenang">
+<rect x="16" y="16" width="508" height="328" rx="34" fill="#FCEBDD" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Matahari pagi lembut di cakrawala -->
+    <circle cx="396" cy="112" r="42" fill="#FFE08A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Awan pastel tenang -->
+    <path d="M 74 108 C 74 90, 94 78, 114 84 C 126 66, 156 66, 168 82 C 186 78, 202 92, 198 108 Z" fill="#FDFBF7" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Laut biru pastel tenang -->
+    <rect x="18" y="180" width="504" height="92" fill="#9CC5E3" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Garis ombak buih lembut -->
+    <path d="M 18 258 Q 144 236 270 258 T 522 258 L 522 284 L 18 284 Z" fill="#FDFBF7" opacity="0.88"/>
+    <path d="M 18 258 Q 144 236 270 258 T 522 258" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Hamparan pasir pantai krem hangat -->
+    <path d="M 18 272 Q 144 252 270 272 T 522 272 L 522 316 Q 522 342 496 342 L 44 342 Q 18 342 18 316 Z" fill="#E6DBC8" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bintang laut & kerang mungil ramah anak -->
+    <circle cx="136" cy="312" r="14" fill="#F6A992" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="408" cy="310" rx="18" ry="12" fill="#FFF8EE" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

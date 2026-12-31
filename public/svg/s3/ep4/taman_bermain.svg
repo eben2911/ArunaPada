@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" width="520" height="360" role="img" aria-label="Taman Bermain Hijau Pastel dengan Pohon Rindang Bangku dan Ayunan">
+<!-- Langit & rumput taman -->
+    <rect x="16" y="16" width="488" height="328" rx="34" fill="#E6F2FA" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 18 242 Q 260 206 502 242 L 502 314 Q 502 342 474 342 L 46 342 Q 18 342 18 314 Z" fill="#C4DEC3"/>
+    <path d="M 18 242 Q 260 206 502 242" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Pohon rindang kiri -->
+    <rect x="94" y="176" width="24" height="106" rx="10" fill="#C9A88A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="106" cy="144" r="56" fill="#B8D8BA" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="72" cy="166" r="34" fill="#9FC4A0" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="142" cy="166" r="32" fill="#C4DEC3" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Ayunan kayu pastel di tengah -->
+    <line x1="214" y1="112" x2="352" y2="112" stroke="#C9A88A" stroke-width="11" stroke-linecap="round"/>
+    <line x1="226" y1="112" x2="196" y2="278" stroke="#C9A88A" stroke-width="10" stroke-linecap="round"/>
+    <line x1="340" y1="112" x2="370" y2="278" stroke="#C9A88A" stroke-width="10" stroke-linecap="round"/>
+    <line x1="214" y1="112" x2="352" y2="112" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Tali & kursi ayunan -->
+    <line x1="260" y1="116" x2="260" y2="226" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="306" y1="116" x2="306" y2="226" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="248" y="224" width="70" height="16" rx="8" fill="#F6A992" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bangku taman kanan -->
+    <rect x="386" y="228" width="88" height="16" rx="7" fill="#F2BC94" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="386" y="252" width="88" height="16" rx="7" fill="#F2BC94" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="400" y1="228" x2="400" y2="294" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="460" y1="228" x2="460" y2="294" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bunga kecil & matahari lembut -->
+    <circle cx="446" cy="72" r="26" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="152" cy="304" r="9" fill="#EEB6B6" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="332" cy="308" r="9" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

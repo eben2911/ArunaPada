@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" width="460" height="320" role="img" aria-label="Pesawat Terbang Pastel dengan Awan Lembut">
+<!-- Awan pastel di latar -->
+    <path d="M 38 258 C 38 236, 62 222, 84 228 C 96 206, 130 204, 146 224 C 168 220, 188 238, 184 258 Z" fill="#FDFBF7" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 288 274 C 288 254, 308 242, 328 248 C 340 228, 370 226, 384 244 C 404 240, 422 256, 418 274 Z" fill="#FDFBF7" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Sayap belakang atas -->
+    <path d="M 206 130 L 244 74 Q 254 62 272 68 L 288 76 L 264 134 Z" fill="#F6A992" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Ekor pesawat -->
+    <path d="M 88 156 L 64 96 Q 62 84 76 84 L 104 86 L 136 144 Z" fill="#E89D93" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Badan pesawat membulat ramah -->
+    <path d="M 74 166 C 74 136, 118 124, 212 124 L 316 124 C 378 124, 414 146, 414 172 C 414 196, 376 208, 314 208 L 132 204 C 92 202, 74 188, 74 166 Z" fill="#FDFBF7" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Garis pastel di badan -->
+    <path d="M 96 184 Q 240 192 396 182" fill="none" stroke="#FFE08A" stroke-width="11" stroke-linecap="round"/>
+    <!-- Kokpit & 4 jendela bundar -->
+    <path d="M 332 136 L 372 136 C 388 140, 396 150, 396 160 L 332 160 Z" fill="#CFE5F5" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="170" cy="156" r="13" fill="#CFE5F5" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="212" cy="156" r="13" fill="#CFE5F5" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="254" cy="156" r="13" fill="#CFE5F5" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="296" cy="156" r="13" fill="#CFE5F5" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Sayap depan utama -->
+    <path d="M 190 176 L 274 176 L 236 244 Q 226 254 208 248 L 184 238 Z" fill="#9CC5E3" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

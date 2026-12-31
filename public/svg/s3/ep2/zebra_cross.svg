@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" width="420" height="280" role="img" aria-label="Marka Penyeberangan Jalan Zebra Cross">
+<!-- Badan jalan perspektif lembut -->
+    <path d="M 56 44 L 364 44 L 402 248 L 18 248 Z" fill="#9A938B" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Trotoar tepi kiri & kanan -->
+    <path d="M 18 248 L 56 44 L 22 44 L 8 248 Z" fill="#F3ECE1" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 364 44 L 402 248 L 412 248 L 398 44 Z" fill="#F3ECE1" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- 5 Garis putih-krem Zebra Cross rapi -->
+    <path d="M 88 64 L 122 64 L 100 230 L 58 230 Z" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 146 64 L 180 64 L 170 230 L 130 230 Z" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 204 64 L 238 64 L 240 230 L 200 230 Z" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 262 64 L 296 64 L 310 230 L 270 230 Z" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 320 64 L 348 64 L 372 230 L 336 230 Z" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

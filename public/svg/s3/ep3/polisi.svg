@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460" width="360" height="460" role="img" aria-label="Ilustrasi Sosok Polisi Ramah Utuh Memakai Topi Seragam Rapi dan Rambu Pengatur Jalan">
+<!-- Bayangan pijakan lembut -->
+  <ellipse cx="180" cy="436" rx="76" ry="14" fill="#E6DBC8" opacity="0.8"/>
+  <path d="M 128 102 C 128 66, 232 66, 232 102 C 232 114, 226 122, 220 122 L 140 122 C 134 122, 128 114, 128 102 Z" fill="#6D584B" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Telinga -->
+  <circle cx="128" cy="116" r="14" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="232" cy="116" r="14" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Leher -->
+  <rect x="166" y="156" width="28" height="24" rx="10" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Kepala bulat ramah balita -->
+  <circle cx="180" cy="112" r="52" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Poni rambut lembut -->
+  <path d="M 134 96 C 146 68, 214 68, 226 96 C 210 86, 194 84, 180 90 C 166 84, 150 86, 134 96 Z" fill="#6D584B" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Mata ramah berbinar -->
+  <circle cx="161" cy="112" r="7.5" fill="#5C4742"/>
+  <circle cx="199" cy="112" r="7.5" fill="#5C4742"/>
+  <circle cx="158.5" cy="109.5" r="2.6" fill="#FDFBF7"/>
+  <circle cx="196.5" cy="109.5" r="2.6" fill="#FDFBF7"/>
+  <!-- Alis lembut -->
+  <path d="M 150 98 Q 161 93 171 98" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 189 98 Q 199 93 210 98" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Pipi merona & senyum hangat -->
+  <ellipse cx="145" cy="122" rx="10" ry="6.5" fill="#EEB6B6" opacity="0.72"/>
+  <ellipse cx="215" cy="122" rx="10" ry="6.5" fill="#EEB6B6" opacity="0.72"/>
+  <path d="M 166 130 Q 180 143 194 130" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Topi polisi biru lembut dengan lencana bintang -->
+    <path d="M 122 86 C 118 46, 242 46, 238 86 Z" fill="#7A9AB8" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 124 88 Q 180 102 236 88 L 234 78 L 126 78 Z" fill="#5C4742" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="180" cy="64" r="11" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Celana seragam & sepatu rapi -->
+    <rect x="142" y="316" width="32" height="94" rx="14" fill="#7A9AB8" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="186" y="316" width="32" height="94" rx="14" fill="#7A9AB8" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="154" cy="420" rx="26" ry="14" fill="#5C4742" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="206" cy="420" rx="26" ry="14" fill="#5C4742" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Lengan seragam polisi -->
+    <path d="M 122 198 C 94 218, 92 260, 108 286" fill="none" stroke="#9CC5E3" stroke-width="28" stroke-linecap="round"/>
+    <path d="M 122 198 C 94 218, 92 260, 108 286" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="110" cy="292" r="14" fill="#F4D7C0" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 238 198 C 266 212, 276 232, 272 256" fill="none" stroke="#9CC5E3" stroke-width="28" stroke-linecap="round"/>
+    <path d="M 238 198 C 266 212, 276 232, 272 256" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Rambu pengatur jalan kecil di tangan polisi -->
+    <line x1="286" y1="264" x2="286" y2="196" stroke="#C9A88A" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="286" cy="172" r="30" fill="#E89D93" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="286" cy="172" r="20" fill="#FFF8EE" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="274" y1="172" x2="298" y2="172" stroke="#E89D93" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="276" cy="258" r="14" fill="#F4D7C0" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Kemeja seragam biru rapi + lencana & sabuk -->
+    <rect x="124" y="176" width="112" height="148" rx="26" fill="#9CC5E3" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 162 176 L 180 202 L 198 176" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="206" cy="218" r="12" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="126" y="284" width="108" height="18" fill="#5C4742" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="168" y="282" width="24" height="22" rx="5" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

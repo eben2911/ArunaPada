@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" width="520" height="360" role="img" aria-label="Pasar Buah Warna-Warni Rapi Berisi Buah dan Sayur Segar">
+<rect x="16" y="16" width="488" height="328" rx="34" fill="#FFF3E4" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="18" y="286" width="484" height="56" rx="18" fill="#F3ECE1"/>
+    <!-- Tiang kios kayu -->
+    <rect x="86" y="126" width="20" height="178" rx="8" fill="#C9A88A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="414" y="126" width="20" height="178" rx="8" fill="#C9A88A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Kanopi bergaris pastel -->
+    <path d="M 62 126 L 96 64 L 424 64 L 458 126 Z" fill="#E89D93" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 134 64 L 122 126 L 182 126 L 188 64 Z" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 244 64 L 244 126 L 298 126 L 298 64 Z" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 354 64 L 366 126 L 418 126 L 402 64 Z" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Scallop tepi kanopi -->
+    <g fill="#FFE08A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="94" cy="130" r="18"/>
+      <circle cx="150" cy="130" r="18"/>
+      <circle cx="206" cy="130" r="18"/>
+      <circle cx="262" cy="130" r="18"/>
+      <circle cx="318" cy="130" r="18"/>
+      <circle cx="374" cy="130" r="18"/>
+      <circle cx="426" cy="130" r="18"/>
+    </g>
+    <!-- Meja pajang buah & 3 keranjang buah segar -->
+    <rect x="76" y="218" width="368" height="86" rx="18" fill="#F2BC94" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Keranjang 1: Apel Merah -->
+    <rect x="108" y="182" width="88" height="44" rx="12" fill="#C9A88A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="132" cy="182" r="16" fill="#E89D93" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="156" cy="178" r="16" fill="#E89D93" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="176" cy="184" r="15" fill="#E89D93" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Keranjang 2: Pisang & Jeruk -->
+    <rect x="216" y="182" width="88" height="44" rx="12" fill="#C9A88A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="240" cy="182" r="16" fill="#FFE08A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="262" cy="178" r="16" fill="#F6A992" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="284" cy="182" r="15" fill="#FFE08A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Keranjang 3: Sayur Hijau -->
+    <rect x="324" y="182" width="88" height="44" rx="12" fill="#C9A88A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="348" cy="182" r="16" fill="#B8D8BA" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="370" cy="178" r="17" fill="#9FC4A0" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="392" cy="182" r="15" fill="#B8D8BA" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Papan kecil di depan meja -->
+    <rect x="196" y="246" width="128" height="36" rx="12" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="232" cy="264" r="9" fill="#E89D93"/>
+    <circle cx="260" cy="264" r="9" fill="#FFE08A"/>
+    <circle cx="288" cy="264" r="9" fill="#B8D8BA"/>
+</svg>

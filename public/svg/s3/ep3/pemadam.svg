@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460" width="360" height="460" role="img" aria-label="Ilustrasi Sosok Pemadam Kebakaran Utuh Memakai Helm Kuning dan Jaket Merah">
+<!-- Bayangan pijakan lembut -->
+  <ellipse cx="180" cy="436" rx="76" ry="14" fill="#E6DBC8" opacity="0.8"/>
+  <path d="M 128 102 C 128 66, 232 66, 232 102 C 232 114, 226 122, 220 122 L 140 122 C 134 122, 128 114, 128 102 Z" fill="#6D584B" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Telinga -->
+  <circle cx="128" cy="116" r="14" fill="#E4BC9C" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="232" cy="116" r="14" fill="#E4BC9C" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Leher -->
+  <rect x="166" y="156" width="28" height="24" rx="10" fill="#E4BC9C" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Kepala bulat ramah balita -->
+  <circle cx="180" cy="112" r="52" fill="#E4BC9C" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Poni rambut lembut -->
+  <path d="M 134 96 C 146 68, 214 68, 226 96 C 210 86, 194 84, 180 90 C 166 84, 150 86, 134 96 Z" fill="#6D584B" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Mata ramah berbinar -->
+  <circle cx="161" cy="112" r="7.5" fill="#5C4742"/>
+  <circle cx="199" cy="112" r="7.5" fill="#5C4742"/>
+  <circle cx="158.5" cy="109.5" r="2.6" fill="#FDFBF7"/>
+  <circle cx="196.5" cy="109.5" r="2.6" fill="#FDFBF7"/>
+  <!-- Alis lembut -->
+  <path d="M 150 98 Q 161 93 171 98" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 189 98 Q 199 93 210 98" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Pipi merona & senyum hangat -->
+  <ellipse cx="145" cy="122" rx="10" ry="6.5" fill="#EEB6B6" opacity="0.72"/>
+  <ellipse cx="215" cy="122" rx="10" ry="6.5" fill="#EEB6B6" opacity="0.72"/>
+  <path d="M 166 130 Q 180 143 194 130" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Helm pelindung kuning pemadam -->
+    <path d="M 112 96 C 118 42, 242 42, 248 96 Z" fill="#FFE08A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 96 96 Q 180 112 264 96 Q 258 84 244 86 L 116 86 Q 102 84 96 96 Z" fill="#F5DC93" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 168 62 L 192 62 L 188 86 L 172 86 Z" fill="#E89D93" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Celana pemadam + garis reflektif -->
+    <rect x="138" y="314" width="36" height="84" rx="14" fill="#D97C72" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="186" y="314" width="36" height="84" rx="14" fill="#D97C72" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="140" y="356" width="32" height="14" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="188" y="356" width="32" height="14" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Sepatu bot pelindung kokoh -->
+    <rect x="132" y="388" width="46" height="38" rx="14" fill="#5C4742" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="182" y="388" width="46" height="38" rx="14" fill="#5C4742" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="134" y="408" width="42" height="9" rx="4" fill="#FFE08A"/>
+    <rect x="184" y="408" width="42" height="9" rx="4" fill="#FFE08A"/>
+    <!-- Lengan jaket merah -->
+    <path d="M 122 198 C 94 220, 92 260, 108 286" fill="none" stroke="#E89D93" stroke-width="30" stroke-linecap="round"/>
+    <path d="M 122 198 C 94 220, 92 260, 108 286" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="110" cy="292" r="14" fill="#E4BC9C" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 238 198 C 266 176, 278 156, 286 140" fill="none" stroke="#E89D93" stroke-width="30" stroke-linecap="round"/>
+    <path d="M 238 198 C 266 176, 278 156, 286 140" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="290" cy="134" r="15" fill="#E4BC9C" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Jaket merah pemadam + garis reflektif kuning -->
+    <rect x="122" y="176" width="116" height="152" rx="28" fill="#E89D93" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="124" y="232" width="112" height="20" fill="#FFE08A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="124" y="286" width="112" height="18" fill="#FFE08A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="180" y1="178" x2="180" y2="326" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="160" cy="208" r="10" fill="#F5DC93" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

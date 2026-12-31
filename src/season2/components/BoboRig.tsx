@@ -88,9 +88,9 @@ export const BoboRig: React.FC<BoboRigProps> = ({
   let bodyPose: BoboBodyPose = "idle";
   if (action === "clap") {
     bodyPose = "clap";
-  } else if (action === "point") {
+  } else if (action === "point" || action === "lookLeftRight") {
     bodyPose = "peek";
-  } else if (action === "wave") {
+  } else if (action === "wave" || action === "pointUp" || action === "stopHand") {
     bodyPose = "jump";
   } else if (action === "mirrorPose") {
     if (mirrorSubPose === "raiseHands") {
@@ -120,6 +120,38 @@ export const BoboRig: React.FC<BoboRigProps> = ({
     case "point": {
       rotateDeg = -3.0;
       tx = -6;
+      break;
+    }
+    case "pointUp": {
+      rotateDeg = 3.2 + Math.sin(tSec * Math.PI * 0.9) * 1.4;
+      ty = breathY - 6;
+      scaleY = 1.02;
+      break;
+    }
+    case "lookLeftRight": {
+      const look = Math.sin(tSec * Math.PI * 0.75);
+      tx = look * 10;
+      rotateDeg = look * 5.2;
+      break;
+    }
+    case "stopHand": {
+      ty = breathY - 2;
+      rotateDeg = 1.5;
+      scaleX = 1.02;
+      break;
+    }
+    case "walkSlow": {
+      const stride = Math.sin((tSec + 0.25) * Math.PI * 1.35);
+      ty = -Math.abs(stride) * 7;
+      rotateDeg = stride * 3.0;
+      tx = stride * 4;
+      break;
+    }
+    case "breatheCalm": {
+      const breath = 0.5 + 0.5 * Math.sin(tSec * Math.PI * 0.55 - Math.PI / 2);
+      scaleX = 1 + breath * 0.032;
+      scaleY = 1 + breath * 0.035;
+      ty = -breath * 4;
       break;
     }
     case "clap": {

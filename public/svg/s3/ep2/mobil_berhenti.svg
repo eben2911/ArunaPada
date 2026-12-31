@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" width="380" height="280" role="img" aria-label="Mobil Pastel Berhenti Tenang di Belakang Garis">
+<!-- Garis berhenti putih di depan mobil -->
+    <rect x="26" y="246" width="332" height="14" rx="7" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="336" y="182" width="16" height="76" rx="7" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Badan mobil biru pastel tenang -->
+    <path d="M 38 186 Q 38 144 76 138 L 106 94 Q 122 76 154 76 L 214 76 Q 244 76 260 98 L 284 138 Q 320 144 320 182 L 320 208 Q 320 220 306 220 L 52 220 Q 38 220 38 206 Z" fill="#9CC5E3" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Jendela -->
+    <path d="M 114 138 L 130 100 Q 136 92 148 92 L 176 92 L 176 138 Z" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 188 92 L 212 92 Q 226 92 234 102 L 258 138 L 188 138 Z" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Lampu rem belakang menyala lembut -->
+    <rect x="38" y="164" width="16" height="24" rx="7" fill="#E89D93" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="308" cy="176" r="11" fill="#FFE08A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Roda -->
+    <circle cx="110" cy="222" r="28" fill="#9A918A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="110" cy="222" r="13" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="256" cy="222" r="28" fill="#9A918A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="256" cy="222" r="13" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

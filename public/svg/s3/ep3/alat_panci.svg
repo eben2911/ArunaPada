@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Ikon Alat Kerja Koki Panci Masak">
+<circle cx="160" cy="160" r="134" fill="#FFF8EE" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Uap hangat lembut -->
+    <path d="M 134 102 Q 128 84 138 72" fill="none" stroke="#F6A992" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 162 96 Q 156 76 166 64" fill="none" stroke="#F6A992" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 190 102 Q 184 84 194 72" fill="none" stroke="#F6A992" stroke-width="6" stroke-linecap="round"/>
+    <!-- Pegangan samping panci -->
+    <rect x="62" y="156" width="32" height="18" rx="9" fill="#C9A88A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="226" y="156" width="32" height="18" rx="9" fill="#C9A88A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Badan panci -->
+    <path d="M 88 148 L 232 148 L 224 226 Q 222 242 204 242 L 116 242 Q 98 242 96 226 Z" fill="#B8D8BA" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Tutup panci -->
+    <path d="M 84 148 C 94 114, 226 114, 236 148 Z" fill="#FFE08A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="160" cy="116" r="12" fill="#E89D93" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Ikon Alat Kerja Pemadam Selang Air">
+<circle cx="160" cy="160" r="134" fill="#FFF8EE" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Gulungan selang lembut -->
+    <circle cx="144" cy="176" r="62" fill="none" stroke="#E89D93" stroke-width="22"/>
+    <circle cx="144" cy="176" r="73" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="144" cy="176" r="51" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="144" cy="176" r="34" fill="#FFE08A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Ujung nozzle selang & tetes air pastel -->
+    <path d="M 188 126 L 234 96 L 246 116 L 198 144 Z" fill="#F5DC93" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 254 84 Q 268 74 266 92 Q 264 100 256 96 Z" fill="#9CC5E3" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 266 112 Q 282 108 276 124 Q 270 132 264 124 Z" fill="#CFE5F5" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" width="240" height="320" role="img" aria-label="Rambu Pejalan Kaki Ramah Mata">
+<ellipse cx="120" cy="304" rx="46" ry="10" fill="#E6DBC8" opacity="0.8"/>
+    <!-- Tiang rambu -->
+    <rect x="111" y="196" width="18" height="106" rx="8" fill="#F3ECE1" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Papan rambu biru pastel membulat -->
+    <rect x="44" y="28" width="152" height="170" rx="28" fill="#9CC5E3" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="58" y="42" width="124" height="142" rx="20" fill="none" stroke="#FFF8EE" stroke-width="5"/>
+    <!-- Segitiga krem & ikon pejalan kaki sederhana ramah anak -->
+    <path d="M 120 60 L 166 164 L 74 164 Z" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="120" cy="96" r="10" fill="#5C4742"/>
+    <line x1="120" y1="108" x2="120" y2="132" stroke="#5C4742" stroke-width="7" stroke-linecap="round"/>
+    <line x1="106" y1="122" x2="134" y2="116" stroke="#5C4742" stroke-width="6" stroke-linecap="round"/>
+    <line x1="120" y1="132" x2="108" y2="152" stroke="#5C4742" stroke-width="6.5" stroke-linecap="round"/>
+    <line x1="120" y1="132" x2="132" y2="152" stroke="#5C4742" stroke-width="6.5" stroke-linecap="round"/>
+</svg>

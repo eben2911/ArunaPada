@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460" width="360" height="460" role="img" aria-label="Ilustrasi Sosok Koki Ramah Utuh Memakai Topi Tinggi Putih Celemek dan Spatula">
+<!-- Bayangan pijakan lembut -->
+  <ellipse cx="180" cy="436" rx="76" ry="14" fill="#E6DBC8" opacity="0.8"/>
+  <path d="M 128 102 C 128 66, 232 66, 232 102 C 232 114, 226 122, 220 122 L 140 122 C 134 122, 128 114, 128 102 Z" fill="#6D584B" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Telinga -->
+  <circle cx="128" cy="116" r="14" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="232" cy="116" r="14" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Leher -->
+  <rect x="166" y="156" width="28" height="24" rx="10" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Kepala bulat ramah balita -->
+  <circle cx="180" cy="112" r="52" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Poni rambut lembut -->
+  <path d="M 134 96 C 146 68, 214 68, 226 96 C 210 86, 194 84, 180 90 C 166 84, 150 86, 134 96 Z" fill="#6D584B" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Mata ramah berbinar -->
+  <circle cx="161" cy="112" r="7.5" fill="#5C4742"/>
+  <circle cx="199" cy="112" r="7.5" fill="#5C4742"/>
+  <circle cx="158.5" cy="109.5" r="2.6" fill="#FDFBF7"/>
+  <circle cx="196.5" cy="109.5" r="2.6" fill="#FDFBF7"/>
+  <!-- Alis lembut -->
+  <path d="M 150 98 Q 161 93 171 98" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 189 98 Q 199 93 210 98" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Pipi merona & senyum hangat -->
+  <ellipse cx="145" cy="122" rx="10" ry="6.5" fill="#EEB6B6" opacity="0.72"/>
+  <ellipse cx="215" cy="122" rx="10" ry="6.5" fill="#EEB6B6" opacity="0.72"/>
+  <path d="M 166 130 Q 180 143 194 130" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Topi koki tinggi putih mengembang -->
+    <path d="M 126 84 C 102 68, 114 34, 144 40 C 154 16, 206 16, 216 40 C 246 34, 258 68, 234 84 Z" fill="#FDFBF7" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="130" y="74" width="100" height="22" rx="8" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Kaki & celana lembut -->
+    <rect x="142" y="318" width="32" height="92" rx="14" fill="#E6DBC8" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="186" y="318" width="32" height="92" rx="14" fill="#E6DBC8" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="154" cy="420" rx="26" ry="14" fill="#C9A88A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="206" cy="420" rx="26" ry="14" fill="#C9A88A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Lengan putih koki -->
+    <path d="M 122 198 C 94 218, 92 260, 108 286" fill="none" stroke="#FDFBF7" stroke-width="28" stroke-linecap="round"/>
+    <path d="M 122 198 C 94 218, 92 260, 108 286" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="110" cy="292" r="14" fill="#F4D7C0" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 238 198 C 268 214, 278 238, 270 264" fill="none" stroke="#FDFBF7" stroke-width="28" stroke-linecap="round"/>
+    <path d="M 238 198 C 268 214, 278 238, 270 264" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Spatula kayu di tangan kanan koki -->
+    <line x1="276" y1="258" x2="294" y2="188" stroke="#C9A88A" stroke-width="9" stroke-linecap="round"/>
+    <rect x="280" y="154" width="34" height="40" rx="10" fill="#C9A88A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="272" cy="264" r="14" fill="#F4D7C0" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Baju koki putih & syal persik -->
+    <rect x="124" y="176" width="112" height="150" rx="28" fill="#FDFBF7" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 156 176 L 180 198 L 204 176 Z" fill="#F6A992" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Celemek pastel rapi -->
+    <path d="M 140 218 L 220 218 L 228 338 Q 180 348 132 338 Z" fill="#F2BC94" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="158" y="264" width="44" height="34" rx="10" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

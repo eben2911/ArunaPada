@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460" width="360" height="460" role="img" aria-label="Ilustrasi Sosok Dokter Ramah Utuh Berseragam Jas Putih dan Stetoskop">
+<!-- Bayangan pijakan lembut -->
+  <ellipse cx="180" cy="436" rx="76" ry="14" fill="#E6DBC8" opacity="0.8"/>
+  <path d="M 122 104 C 118 148, 128 168, 146 172 L 214 172 C 232 168, 242 148, 238 104 C 236 62, 124 62, 122 104 Z" fill="#6D584B" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Telinga -->
+  <circle cx="128" cy="116" r="14" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="232" cy="116" r="14" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Leher -->
+  <rect x="166" y="156" width="28" height="24" rx="10" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Kepala bulat ramah balita -->
+  <circle cx="180" cy="112" r="52" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Poni rambut lembut -->
+  <path d="M 134 96 C 146 68, 214 68, 226 96 C 210 86, 194 84, 180 90 C 166 84, 150 86, 134 96 Z" fill="#6D584B" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Mata ramah berbinar -->
+  <circle cx="161" cy="112" r="7.5" fill="#5C4742"/>
+  <circle cx="199" cy="112" r="7.5" fill="#5C4742"/>
+  <circle cx="158.5" cy="109.5" r="2.6" fill="#FDFBF7"/>
+  <circle cx="196.5" cy="109.5" r="2.6" fill="#FDFBF7"/>
+  <!-- Alis lembut -->
+  <path d="M 150 98 Q 161 93 171 98" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 189 98 Q 199 93 210 98" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Pipi merona & senyum hangat -->
+  <ellipse cx="145" cy="122" rx="10" ry="6.5" fill="#EEB6B6" opacity="0.72"/>
+  <ellipse cx="215" cy="122" rx="10" ry="6.5" fill="#EEB6B6" opacity="0.72"/>
+  <path d="M 166 130 Q 180 143 194 130" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Kaki & Celana lembut -->
+    <rect x="142" y="316" width="32" height="96" rx="14" fill="#9CC5E3" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="186" y="316" width="32" height="96" rx="14" fill="#9CC5E3" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Sepatu nyaman membulat -->
+    <ellipse cx="154" cy="420" rx="26" ry="14" fill="#C9A88A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="206" cy="420" rx="26" ry="14" fill="#C9A88A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Tangan kiri & kanan -->
+    <path d="M 122 198 C 94 218, 92 264, 110 288" fill="none" stroke="#FDFBF7" stroke-width="28" stroke-linecap="round"/>
+    <path d="M 122 198 C 94 218, 92 264, 110 288" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="112" cy="294" r="14" fill="#F4D7C0" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 238 198 C 266 218, 272 254, 258 278" fill="none" stroke="#FDFBF7" stroke-width="28" stroke-linecap="round"/>
+    <path d="M 238 198 C 266 218, 272 254, 258 278" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="256" cy="284" r="14" fill="#F4D7C0" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Baju dalam mint + Jas Putih Dokter -->
+    <rect x="132" y="176" width="96" height="156" rx="28" fill="#B8D8BA" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 120 184 Q 124 174 146 176 L 166 218 L 166 342 L 116 342 Q 112 266 120 184 Z" fill="#FDFBF7" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 240 184 Q 236 174 214 176 L 194 218 L 194 342 L 244 342 Q 248 266 240 184 Z" fill="#FDFBF7" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Saku jas + tanda plus ramah -->
+    <rect x="200" y="266" width="32" height="32" rx="8" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="216" y1="274" x2="216" y2="290" stroke="#E89D93" stroke-width="5" stroke-linecap="round"/>
+    <line x1="208" y1="282" x2="224" y2="282" stroke="#E89D93" stroke-width="5" stroke-linecap="round"/>
+    <!-- Stetoskop di leher dokter -->
+    <path d="M 152 174 C 142 214, 152 248, 178 250 C 204 252, 218 214, 208 174" fill="none" stroke="#7A9AB8" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="178" cy="252" r="12" fill="#FFE08A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

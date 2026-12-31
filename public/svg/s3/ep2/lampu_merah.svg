@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 400" width="260" height="400" role="img" aria-label="Lampu Lalu Lintas Merah Menyala Lembut">
+<ellipse cx="130" cy="382" rx="56" ry="11" fill="#E6DBC8" opacity="0.8"/>
+    <!-- Tiang & dudukan -->
+    <rect x="118" y="274" width="24" height="106" rx="10" fill="#F3ECE1" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="92" y="366" width="76" height="18" rx="9" fill="#C9A88A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Badan kotak lampu -->
+    <rect x="64" y="24" width="132" height="260" rx="34" fill="#7D726A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="76" y="36" width="108" height="236" rx="26" fill="#6A6058"/>
+    <!-- Lampu Merah AKTIF menyala lembut -->
+    <circle cx="130" cy="86" r="38" fill="#E89D93" opacity="0.34"/>
+    <circle cx="130" cy="86" r="29" fill="#E87D72" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="120" cy="76" r="8" fill="#FFF8EE" opacity="0.72"/>
+    <!-- Lampu Kuning redup -->
+    <circle cx="130" cy="154" r="28" fill="#8C837A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Lampu Hijau redup -->
+    <circle cx="130" cy="222" r="28" fill="#8C837A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

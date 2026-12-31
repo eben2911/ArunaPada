@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Ikon Alat Kerja Dokter Stetoskop">
+<circle cx="160" cy="160" r="134" fill="#FFF8EE" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Selang stetoskop melengkung lembut -->
+    <path d="M 102 74 C 92 152, 118 192, 160 192 C 202 192, 228 152, 218 74" fill="none" stroke="#9CC5E3" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 102 74 C 92 152, 118 192, 160 192 C 202 192, 228 152, 218 74" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 160 192 C 160 246, 226 254, 226 210" fill="none" stroke="#9CC5E3" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 160 192 C 160 246, 226 254, 226 210" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Ujung telinga -->
+    <circle cx="102" cy="70" r="12" fill="#5C4742"/>
+    <circle cx="218" cy="70" r="12" fill="#5C4742"/>
+    <!-- Diafragma bulat -->
+    <circle cx="226" cy="204" r="28" fill="#FFE08A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="226" cy="204" r="14" fill="#FDFBF7" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

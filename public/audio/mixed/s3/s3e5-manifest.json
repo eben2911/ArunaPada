@@ -1,0 +1,366 @@
+{
+  "episodeId": "S3E5-MengenalAlam",
+  "slug": "s3e5",
+  "title": "Mengenal Alam",
+  "subtitle": "Season 3 • Episode 5 • Mengenal Alam",
+  "fps": 30,
+  "targetDurationSec": 190,
+  "totalDurationSec": 190,
+  "totalDurationInFrames": 5701,
+  "mixedAudioDurationSec": 190.032,
+  "mixedAudioDurationInFrames": 5701,
+  "outroStartSec": 161.8,
+  "voice": "Sulafat",
+  "mixedTrackPublicPath": "audio/mixed/s3/s3e5-mix.mp3",
+  "bgmTrack": "audio/bgm/bgm_playful_soft.mp3",
+  "outroBgmTrack": "audio/bgm/bgm_calm_outro.mp3",
+  "hasFinalTts": false,
+  "realVoCount": 0,
+  "placeholderVoCount": 15,
+  "segments": [
+    {
+      "id": "s3e5_01",
+      "segmentKey": "intro_1",
+      "section": "intro",
+      "topicIndex": -1,
+      "text": "Halo teman-teman! Hari ini Mila dan Bobo ingin mengajak teman-teman melihat keindahan alam yang sangat tenang.",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, low-stimulation",
+      "startSec": 0.8,
+      "estimatedDurationSec": 9,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_01.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_breeze_soft.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.72
+        }
+      ]
+    },
+    {
+      "id": "s3e5_02",
+      "segmentKey": "intro_2",
+      "section": "intro",
+      "topicIndex": -1,
+      "text": "Di sekitar kita ada lima pemandangan alam yang indah. Ayo kita amati pelan-pelan bersama Bobo ya!",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 11.8,
+      "estimatedDurationSec": 8.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_02.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.4,
+          "volumeScale": 0.65
+        }
+      ]
+    },
+    {
+      "id": "s3e5_03",
+      "segmentKey": "gunung_1",
+      "section": "learn",
+      "topicIndex": 0,
+      "text": "Pertama, lihat ke atas! Bentuknya sangat tinggi, berwarna hijau, dan dekat dengan awan putih di langit. Apa namanya ya?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 22.8,
+      "estimatedDurationSec": 10,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_03.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_breeze_soft.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.76
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 10.2,
+          "volumeScale": 0.66
+        }
+      ]
+    },
+    {
+      "id": "s3e5_04",
+      "segmentKey": "gunung_2",
+      "section": "learn",
+      "topicIndex": 0,
+      "text": "Benar! Ini... gu... nung! Udara di sekitar gunung terasa sejuk sekali, awannya melayang pelan di langit.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 35.8,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_04.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.76
+        },
+        {
+          "file": "audio/sfx/s3/sfx_breeze_soft.mp3",
+          "offsetSec": 4.5,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e5_05",
+      "segmentKey": "sungai_1",
+      "section": "learn",
+      "topicIndex": 1,
+      "text": "Kedua, dengarkan gemericik air pelan ini! Air jernih yang mengalir panjang berkelok-kelok melewati bebatuan kecil. Apa ya namanya?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 47.8,
+      "estimatedDurationSec": 10.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_05.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_river_trickle_soft.mp3",
+          "offsetSec": 0.4,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 10.7,
+          "volumeScale": 0.66
+        }
+      ]
+    },
+    {
+      "id": "s3e5_06",
+      "segmentKey": "sungai_2",
+      "section": "learn",
+      "topicIndex": 1,
+      "text": "Hebat! Ini... su... ngai! Air sungai mengalir dengan tenang dan segar di antara batu-batu kecil.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 61.3,
+      "estimatedDurationSec": 9,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_06.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.76
+        },
+        {
+          "file": "audio/sfx/s3/sfx_river_trickle_soft.mp3",
+          "offsetSec": 4.2,
+          "volumeScale": 0.7
+        }
+      ]
+    },
+    {
+      "id": "s3e5_07",
+      "segmentKey": "airterjun_1",
+      "section": "learn",
+      "topicIndex": 2,
+      "text": "Ketiga, lihat air yang turun dari tebing batu tinggi seperti tirai air yang segar! Ada buih lembut di bawahnya. Apa ya itu?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 72.8,
+      "estimatedDurationSec": 10.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_07.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_waterfall_soft.mp3",
+          "offsetSec": 0.4,
+          "volumeScale": 0.74
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 10.7,
+          "volumeScale": 0.66
+        }
+      ]
+    },
+    {
+      "id": "s3e5_08",
+      "segmentKey": "airterjun_2",
+      "section": "learn",
+      "topicIndex": 2,
+      "text": "Pintar sekali! A... ir ter... jun! Air terjun jatuh pelan dari tebing membuat suasana terasa begitu sejuk.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 86.3,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_08.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.76
+        },
+        {
+          "file": "audio/sfx/s3/sfx_waterfall_soft.mp3",
+          "offsetSec": 4.4,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e5_09",
+      "segmentKey": "danau_1",
+      "section": "learn",
+      "topicIndex": 3,
+      "text": "Keempat, lihat hamparan air yang luas dan sangat tenang, dikelilingi pepohonan rindang! Pemandangan apakah ini ya?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 98.3,
+      "estimatedDurationSec": 10,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_09.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_lake_ripple_soft.mp3",
+          "offsetSec": 0.4,
+          "volumeScale": 0.76
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 10.2,
+          "volumeScale": 0.66
+        }
+      ]
+    },
+    {
+      "id": "s3e5_10",
+      "segmentKey": "danau_2",
+      "section": "learn",
+      "topicIndex": 3,
+      "text": "Betul! Ini... da... nau! Permukaan air danau tenang sekali dengan riak air halus saat tertiup angin.",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, low-stimulation",
+      "startSec": 111.3,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_10.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.76
+        },
+        {
+          "file": "audio/sfx/s3/sfx_lake_ripple_soft.mp3",
+          "offsetSec": 4.4,
+          "volumeScale": 0.7
+        }
+      ]
+    },
+    {
+      "id": "s3e5_11",
+      "segmentKey": "pantai_1",
+      "section": "learn",
+      "topicIndex": 4,
+      "text": "Kelima, dengarkan desir ombak lembut ini! Pasir hangat bertemu air laut yang datang dan pergi pelan. Tempat apakah ini ya?",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, low-stimulation",
+      "startSec": 123.3,
+      "estimatedDurationSec": 10.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_11.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_ocean_wave_soft.mp3",
+          "offsetSec": 0.4,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 10.7,
+          "volumeScale": 0.66
+        }
+      ]
+    },
+    {
+      "id": "s3e5_12",
+      "segmentKey": "pantai_2",
+      "section": "learn",
+      "topicIndex": 4,
+      "text": "Yey! Ini... pan... tai! Ombak pantai datang pelan... lalu pergi lagi pelan. Bobo senang sekali melihat pantai!",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 136.8,
+      "estimatedDurationSec": 10,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_12.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.76
+        },
+        {
+          "file": "audio/sfx/s3/sfx_ocean_wave_soft.mp3",
+          "offsetSec": 4.2,
+          "volumeScale": 0.72
+        }
+      ]
+    },
+    {
+      "id": "s3e5_13",
+      "segmentKey": "review_1",
+      "section": "review",
+      "topicIndex": 99,
+      "text": "Hari ini kita melihat lima keindahan alam! Gunung, sungai, air terjun, danau, dan pantai.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 149.3,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_13.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.76
+        }
+      ]
+    },
+    {
+      "id": "s3e5_14",
+      "segmentKey": "outro_1",
+      "section": "outro",
+      "topicIndex": 99,
+      "text": "Sebelum berpisah, ayo tarik napas pelan bersama Mila dan Bobo... lalu hembuskan dengan tenang. Indahnya alam kita ya.",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, cocok untuk anak di bawah 4 tahun",
+      "startSec": 161.8,
+      "estimatedDurationSec": 10.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_14.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_breeze_soft.mp3",
+          "offsetSec": 0.5,
+          "volumeScale": 0.65
+        }
+      ]
+    },
+    {
+      "id": "s3e5_15",
+      "segmentKey": "outro_2",
+      "section": "outro",
+      "topicIndex": 99,
+      "text": "Terima kasih sudah menemani Mila dan Bobo di seluruh petualangan Season tiga! Sampai jumpa lagi! Dadah!",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, cocok untuk anak di bawah 4 tahun",
+      "startSec": 175.3,
+      "estimatedDurationSec": 8.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3.5,
+      "ttsCachePath": "cache/tts/s3/s3e5/s3e5_15.wav",
+      "sfxCues": []
+    }
+  ]
+}

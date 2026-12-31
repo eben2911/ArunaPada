@@ -1,0 +1,325 @@
+{
+  "episodeId": "S3E4-TempatUmum",
+  "slug": "s3e4",
+  "title": "Tempat Umum & Fungsinya",
+  "subtitle": "Season 3 • Episode 4 • Tempat Umum",
+  "fps": 30,
+  "targetDurationSec": 182,
+  "totalDurationSec": 182,
+  "totalDurationInFrames": 5462,
+  "mixedAudioDurationSec": 182.04,
+  "mixedAudioDurationInFrames": 5462,
+  "outroStartSec": 149.3,
+  "voice": "Sulafat",
+  "mixedTrackPublicPath": "audio/mixed/s3/s3e4-mix.mp3",
+  "bgmTrack": "audio/bgm/bgm_playful_soft.mp3",
+  "outroBgmTrack": "audio/bgm/bgm_calm_outro.mp3",
+  "hasFinalTts": false,
+  "realVoCount": 0,
+  "placeholderVoCount": 14,
+  "segments": [
+    {
+      "id": "s3e4_01",
+      "segmentKey": "intro_1",
+      "section": "intro",
+      "topicIndex": -1,
+      "text": "Halo teman-teman! Hari ini Mila dan Bobo berjalan santai melihat tempat-tempat umum di kota kita.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 0.8,
+      "estimatedDurationSec": 8.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_01.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.4,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e4_02",
+      "segmentKey": "intro_2",
+      "section": "intro",
+      "topicIndex": -1,
+      "text": "Setiap tempat umum punya kegunaan yang hebat untuk kita kunjungi bersama keluarga. Ayo kita lihat satu per satu!",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 11.3,
+      "estimatedDurationSec": 9,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_02.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_bobo_boing.mp3",
+          "offsetSec": 6.8,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e4_03",
+      "segmentKey": "taman_1",
+      "section": "learn",
+      "topicIndex": 0,
+      "text": "Pertama, lihat tempat dengan banyak pohon hijau, rumput lembut, bangku, dan ayunan! Tempat apakah ini ya teman-teman?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 22.8,
+      "estimatedDurationSec": 10,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_03.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_park_bird_soft.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.74
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 10.2,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e4_04",
+      "segmentKey": "taman_2",
+      "section": "learn",
+      "topicIndex": 0,
+      "text": "Benar! Ta... man ber... ma... in! Di taman bermain kita bisa bermain santai dan menghirup udara segar.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 35.8,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_04.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/s3/sfx_park_bird_soft.mp3",
+          "offsetSec": 4.8,
+          "volumeScale": 0.62
+        }
+      ]
+    },
+    {
+      "id": "s3e4_05",
+      "segmentKey": "pasar_1",
+      "section": "learn",
+      "topicIndex": 1,
+      "text": "Kedua, lihat kios warna-warni yang penuh buah segar dan sayur sehat! Di mana ya kita membeli buah dan sayur?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 47.8,
+      "estimatedDurationSec": 10,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_05.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_shop_bell_soft.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.74
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 10.2,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e4_06",
+      "segmentKey": "pasar_2",
+      "section": "learn",
+      "topicIndex": 1,
+      "text": "Hebat! Pa... sar bu... ah! Di pasar buah kita bisa memilih buah segar dan bahan makanan bersama ayah atau ibu.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 60.8,
+      "estimatedDurationSec": 10,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_06.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/s3/sfx_shop_bell_soft.mp3",
+          "offsetSec": 4.6,
+          "volumeScale": 0.62
+        }
+      ]
+    },
+    {
+      "id": "s3e4_07",
+      "segmentKey": "klinik_1",
+      "section": "learn",
+      "topicIndex": 2,
+      "text": "Ketiga, lihat gedung yang bersih, tenang, dan punya simbol kesehatan ramah di depannya! Tempat apakah ini ya?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 73.3,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_07.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.72
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 9.7,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e4_08",
+      "segmentKey": "klinik_2",
+      "section": "learn",
+      "topicIndex": 2,
+      "text": "Pintar sekali! Kli... nik ke... se... ha... tan! Tempat yang nyaman untuk bertemu dokter dan memeriksa kesehatan kita.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 85.8,
+      "estimatedDurationSec": 10,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_08.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        }
+      ]
+    },
+    {
+      "id": "s3e4_09",
+      "segmentKey": "perpus_1",
+      "section": "learn",
+      "topicIndex": 3,
+      "text": "Keempat, lihat ruangan hangat yang penuh rak buku cerita bergambar! Di tempat ini kita berbicara pelan. Apa namanya ya?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 98.3,
+      "estimatedDurationSec": 10,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_09.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_page_turn_soft.mp3",
+          "offsetSec": 0.4,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 10.2,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e4_10",
+      "segmentKey": "perpus_2",
+      "section": "learn",
+      "topicIndex": 3,
+      "text": "Betul! Per... pus... ta... ka... an! Di perpustakaan kita membaca buku cerita dengan suara pelan dan tenang.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 111.3,
+      "estimatedDurationSec": 10,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_10.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/s3/sfx_page_turn_soft.mp3",
+          "offsetSec": 5,
+          "volumeScale": 0.72
+        }
+      ]
+    },
+    {
+      "id": "s3e4_11",
+      "segmentKey": "review_1",
+      "section": "review",
+      "topicIndex": 99,
+      "text": "Wah, hari ini kita mengenal empat tempat umum! Taman bermain untuk bermain, pasar buah untuk berbelanja, klinik untuk periksa kesehatan, dan perpustakaan untuk membaca.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 123.8,
+      "estimatedDurationSec": 13,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_11.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        }
+      ]
+    },
+    {
+      "id": "s3e4_12",
+      "segmentKey": "review_2",
+      "section": "review",
+      "topicIndex": 99,
+      "text": "Hmm, dari keempat tempat tadi, tempat mana yang paling disukai teman-teman?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 139.3,
+      "estimatedDurationSec": 7,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_12.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 7.2,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e4_13",
+      "segmentKey": "outro_1",
+      "section": "outro",
+      "topicIndex": 99,
+      "text": "Asyik sekali! Semua tempat umum jadi nyaman kalau kita jaga kebersihannya bersama-sama.",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, cocok untuk anak di bawah 4 tahun",
+      "startSec": 149.3,
+      "estimatedDurationSec": 8,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_13.wav",
+      "sfxCues": []
+    },
+    {
+      "id": "s3e4_14",
+      "segmentKey": "outro_2",
+      "section": "outro",
+      "topicIndex": 99,
+      "text": "Terima kasih sudah jalan-jalan bersama Mila dan Bobo. Sampai jumpa lagi! Dadah!",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, cocok untuk anak di bawah 4 tahun",
+      "startSec": 159.3,
+      "estimatedDurationSec": 7,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3.5,
+      "ttsCachePath": "cache/tts/s3/s3e4/s3e4_14.wav",
+      "sfxCues": []
+    }
+  ]
+}

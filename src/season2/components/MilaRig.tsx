@@ -14,12 +14,17 @@ export type S2CharacterExpression = "happy" | "curious" | "calm" | "blink";
 export type S2CharacterAction =
   | "idle"
   | "point"
+  | "pointUp"
   | "wave"
   | "clap"
   | "nod"
   | "shakeHead"
   | "stomp"
-  | "mirrorPose";
+  | "mirrorPose"
+  | "lookLeftRight"
+  | "stopHand"
+  | "walkSlow"
+  | "breatheCalm";
 
 export type S2MirrorSubPose =
   | "touchNose"
@@ -105,7 +110,11 @@ export const MilaRig: React.FC<MilaRigProps> = ({
   let handPose: MilaHandPose = "idle";
   if (action === "point") {
     handPose = "point";
-  } else if (action === "wave") {
+  } else if (
+    action === "wave" ||
+    action === "pointUp" ||
+    action === "stopHand"
+  ) {
     handPose = "wave";
   } else if (action === "mirrorPose") {
     if (mirrorSubPose === "slowWave" || mirrorSubPose === "raiseHands") {
@@ -134,6 +143,39 @@ export const MilaRig: React.FC<MilaRigProps> = ({
     case "point": {
       rotateDeg = 2.2 + Math.sin(tSec * Math.PI * 1.1) * 1.2;
       tx = 6;
+      break;
+    }
+    case "pointUp": {
+      rotateDeg = -3.2 + Math.sin(tSec * Math.PI * 0.9) * 1.4;
+      ty = breathY - 5;
+      scaleY = 1.02;
+      break;
+    }
+    case "lookLeftRight": {
+      // Menengok kiri pelan -> jeda -> kanan pelan (ramah balita di zebra cross)
+      const look = Math.sin(tSec * Math.PI * 0.75);
+      tx = look * 10;
+      rotateDeg = look * 4.8;
+      break;
+    }
+    case "stopHand": {
+      ty = breathY - 2;
+      rotateDeg = -1.2;
+      scaleX = 1.015;
+      break;
+    }
+    case "walkSlow": {
+      const stride = Math.sin(tSec * Math.PI * 1.35);
+      ty = -Math.abs(stride) * 6;
+      rotateDeg = stride * 2.4;
+      tx = stride * 4;
+      break;
+    }
+    case "breatheCalm": {
+      const breath = 0.5 + 0.5 * Math.sin(tSec * Math.PI * 0.55 - Math.PI / 2);
+      scaleX = 1 + breath * 0.028;
+      scaleY = 1 + breath * 0.032;
+      ty = -breath * 4;
       break;
     }
     case "clap": {
@@ -241,6 +283,51 @@ export const MilaRig: React.FC<MilaRigProps> = ({
             strokeWidth={4}
             opacity={0.65}
           />
+        </svg>
+      )}
+
+      {action === "stopHand" && (
+        <svg
+          width={width}
+          height={height}
+          viewBox="0 0 360 424"
+          style={{ position: "absolute", inset: 0, pointerEvents: "none" }}
+          aria-hidden="true"
+        >
+          <circle
+            cx={304}
+            cy={158}
+            r={30 + Math.sin(tSec * Math.PI * 1.1) * 3}
+            fill="rgba(232, 157, 147, 0.28)"
+            stroke={BRAND_PALETTE.peachDawn}
+            strokeWidth={4.5}
+          />
+          <path
+            d="M 294 166 L 294 150 M 301 166 L 301 146 M 308 166 L 308 148 M 314 166 L 314 153"
+            stroke={BRAND_PALETTE.cocoaInk}
+            strokeWidth={3.5}
+            strokeLinecap="round"
+          />
+        </svg>
+      )}
+
+      {action === "pointUp" && (
+        <svg
+          width={width}
+          height={height}
+          viewBox="0 0 360 424"
+          style={{ position: "absolute", inset: 0, pointerEvents: "none" }}
+          aria-hidden="true"
+        >
+          <g
+            stroke={BRAND_PALETTE.butterSun}
+            strokeWidth={5}
+            strokeLinecap="round"
+            opacity={0.6 + 0.3 * Math.sin(tSec * Math.PI * 1.2)}
+          >
+            <path d="M 292 126 L 304 106 L 316 126" fill="none" />
+            <line x1={304} y1={108} x2={304} y2={140} />
+          </g>
         </svg>
       )}
 

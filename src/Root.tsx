@@ -39,6 +39,23 @@ import type { AudioManifest } from "./design/audioConfig";
 import { BRAND_TYPOGRAPHY, YOUTUBE_BRAND_SPECS } from "./design/brandTheme";
 import { VIDEO_CONFIG } from "./design/palette";
 import {
+  S3E1NamaKendaraan,
+  S3E2LampuLaluLintas,
+  S3E3PekerjaanSeragam,
+  S3E4TempatUmum,
+  S3E5MengenalAlam,
+  S3_DEFAULT_MANIFESTS,
+  S3_VISUAL_CONFIGS,
+  ThumbnailS3E1,
+  ThumbnailS3E2,
+  ThumbnailS3E3,
+  ThumbnailS3E4,
+  ThumbnailS3E5,
+  buildSeason3Timeline,
+  type Season3EpisodeProps,
+} from "./season3";
+import type { S3AudioManifest, S3EpisodeId } from "./data/season3";
+import {
   S2E1AnggotaTubuh,
   S2E2AyoBergerak,
   S2E3Pancaindra,
@@ -418,9 +435,273 @@ const S2_DEFAULT_DURATIONS: Record<S2EpisodeId, number> = {
     ).totalDurationInFrames + BUMPER_3S_DURATION_FRAMES,
 };
 
+type Season3CompositionProps = Season3EpisodeProps & EpisodeOpeningOptions;
+
+const createSeason3Composition = (
+  episodeId: S3EpisodeId,
+  Inner: React.FC<Season3EpisodeProps>,
+): React.FC<Season3CompositionProps> => {
+  const defaultOpeningSubtitle = S3_VISUAL_CONFIGS[episodeId].openingSubtitle;
+  const WrappedSeason3Episode: React.FC<Season3CompositionProps> = ({
+    includeOpeningBumper = true,
+    openingSubtitle = defaultOpeningSubtitle,
+    openingMode = "intro",
+    showCornerLogo = true,
+    ...episodeProps
+  }) => (
+    <EpisodeWithOpening
+      includeOpeningBumper={includeOpeningBumper}
+      openingSubtitle={openingSubtitle}
+      openingMode={openingMode}
+      showCornerLogo={showCornerLogo}
+      enableMissingAudioFallback={episodeProps.enableMissingAudioFallback}
+    >
+      <Inner {...episodeProps} showCornerLogo={false} />
+    </EpisodeWithOpening>
+  );
+  return WrappedSeason3Episode;
+};
+
+const S3E1Composition = createSeason3Composition(
+  "S3E1-NamaKendaraan",
+  S3E1NamaKendaraan,
+);
+const S3E2Composition = createSeason3Composition(
+  "S3E2-LampuLaluLintas",
+  S3E2LampuLaluLintas,
+);
+const S3E3Composition = createSeason3Composition(
+  "S3E3-PekerjaanSeragam",
+  S3E3PekerjaanSeragam,
+);
+const S3E4Composition = createSeason3Composition(
+  "S3E4-TempatUmum",
+  S3E4TempatUmum,
+);
+const S3E5Composition = createSeason3Composition(
+  "S3E5-MengenalAlam",
+  S3E5MengenalAlam,
+);
+
+async function loadOptionalS3Manifest(
+  episodeId: S3EpisodeId,
+  existing?: S3AudioManifest | null,
+): Promise<S3AudioManifest> {
+  if (existing) {
+    return existing;
+  }
+  const publicPath = S3_VISUAL_CONFIGS[episodeId].manifestPublicPath;
+  if (hasStaticAudioFile(publicPath)) {
+    try {
+      const response = await fetch(staticFile(publicPath));
+      if (response.ok) {
+        return (await response.json()) as S3AudioManifest;
+      }
+    } catch {
+      return S3_DEFAULT_MANIFESTS[episodeId];
+    }
+  }
+  return S3_DEFAULT_MANIFESTS[episodeId];
+}
+
+async function probeMasterMp3DurationSec(
+  publicPath: string,
+): Promise<number | null> {
+  if (typeof Audio === "undefined" || !hasStaticAudioFile(publicPath)) {
+    return null;
+  }
+  return new Promise<number | null>((resolve) => {
+    const audio = new Audio(staticFile(publicPath));
+    audio.preload = "metadata";
+    const timer = setTimeout(() => {
+      audio.src = "";
+      resolve(null);
+    }, 4000);
+    audio.addEventListener(
+      "loadedmetadata",
+      () => {
+        clearTimeout(timer);
+        const dur =
+          Number.isFinite(audio.duration) && audio.duration > 0
+            ? audio.duration
+            : null;
+        audio.src = "";
+        resolve(dur);
+      },
+      { once: true },
+    );
+    audio.addEventListener(
+      "error",
+      () => {
+        clearTimeout(timer);
+        audio.src = "";
+        resolve(null);
+      },
+      { once: true },
+    );
+  });
+}
+
+const createCalculateS3Metadata = (
+  episodeId: S3EpisodeId,
+): CalculateMetadataFunction<Season3CompositionProps> => {
+  return async ({ props }) => {
+    const manifest = await loadOptionalS3Manifest(episodeId, props.manifest);
+    const timeline = buildSeason3Timeline(manifest, VIDEO_CONFIG.fps);
+    const probedSec = await probeMasterMp3DurationSec(
+      manifest.mixedTrackPublicPath,
+    );
+    const probedFrames =
+      probedSec !== null ? Math.ceil(probedSec * VIDEO_CONFIG.fps) : 0;
+    const episodeFrames = Math.max(
+      timeline.totalDurationInFrames,
+      probedFrames,
+    );
+    return {
+      durationInFrames: episodeFrames + getOpeningFrames(props),
+      props: {
+        ...props,
+        manifest,
+      },
+    };
+  };
+};
+
+const calculateS3E1Metadata = createCalculateS3Metadata("S3E1-NamaKendaraan");
+const calculateS3E2Metadata = createCalculateS3Metadata("S3E2-LampuLaluLintas");
+const calculateS3E3Metadata = createCalculateS3Metadata("S3E3-PekerjaanSeragam");
+const calculateS3E4Metadata = createCalculateS3Metadata("S3E4-TempatUmum");
+const calculateS3E5Metadata = createCalculateS3Metadata("S3E5-MengenalAlam");
+
+const S3_DEFAULT_DURATIONS: Record<S3EpisodeId, number> = {
+  "S3E1-NamaKendaraan":
+    buildSeason3Timeline(
+      S3_DEFAULT_MANIFESTS["S3E1-NamaKendaraan"],
+      VIDEO_CONFIG.fps,
+    ).totalDurationInFrames + BUMPER_3S_DURATION_FRAMES,
+  "S3E2-LampuLaluLintas":
+    buildSeason3Timeline(
+      S3_DEFAULT_MANIFESTS["S3E2-LampuLaluLintas"],
+      VIDEO_CONFIG.fps,
+    ).totalDurationInFrames + BUMPER_3S_DURATION_FRAMES,
+  "S3E3-PekerjaanSeragam":
+    buildSeason3Timeline(
+      S3_DEFAULT_MANIFESTS["S3E3-PekerjaanSeragam"],
+      VIDEO_CONFIG.fps,
+    ).totalDurationInFrames + BUMPER_3S_DURATION_FRAMES,
+  "S3E4-TempatUmum":
+    buildSeason3Timeline(
+      S3_DEFAULT_MANIFESTS["S3E4-TempatUmum"],
+      VIDEO_CONFIG.fps,
+    ).totalDurationInFrames + BUMPER_3S_DURATION_FRAMES,
+  "S3E5-MengenalAlam":
+    buildSeason3Timeline(
+      S3_DEFAULT_MANIFESTS["S3E5-MengenalAlam"],
+      VIDEO_CONFIG.fps,
+    ).totalDurationInFrames + BUMPER_3S_DURATION_FRAMES,
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Season3">
+        <Composition
+          id="S3E1-NamaKendaraan"
+          component={S3E1Composition}
+          durationInFrames={S3_DEFAULT_DURATIONS["S3E1-NamaKendaraan"]}
+          fps={VIDEO_CONFIG.fps}
+          width={VIDEO_CONFIG.width}
+          height={VIDEO_CONFIG.height}
+          defaultProps={{
+            manifest: null,
+            showSubtitles: true,
+            showCornerLogo: true,
+            enableMissingAudioFallback: true,
+            includeOpeningBumper: true,
+            openingSubtitle:
+              S3_VISUAL_CONFIGS["S3E1-NamaKendaraan"].openingSubtitle,
+            openingMode: "intro",
+          }}
+          calculateMetadata={calculateS3E1Metadata}
+        />
+        <Composition
+          id="S3E2-LampuLaluLintas"
+          component={S3E2Composition}
+          durationInFrames={S3_DEFAULT_DURATIONS["S3E2-LampuLaluLintas"]}
+          fps={VIDEO_CONFIG.fps}
+          width={VIDEO_CONFIG.width}
+          height={VIDEO_CONFIG.height}
+          defaultProps={{
+            manifest: null,
+            showSubtitles: true,
+            showCornerLogo: true,
+            enableMissingAudioFallback: true,
+            includeOpeningBumper: true,
+            openingSubtitle:
+              S3_VISUAL_CONFIGS["S3E2-LampuLaluLintas"].openingSubtitle,
+            openingMode: "intro",
+          }}
+          calculateMetadata={calculateS3E2Metadata}
+        />
+        <Composition
+          id="S3E3-PekerjaanSeragam"
+          component={S3E3Composition}
+          durationInFrames={S3_DEFAULT_DURATIONS["S3E3-PekerjaanSeragam"]}
+          fps={VIDEO_CONFIG.fps}
+          width={VIDEO_CONFIG.width}
+          height={VIDEO_CONFIG.height}
+          defaultProps={{
+            manifest: null,
+            showSubtitles: true,
+            showCornerLogo: true,
+            enableMissingAudioFallback: true,
+            includeOpeningBumper: true,
+            openingSubtitle:
+              S3_VISUAL_CONFIGS["S3E3-PekerjaanSeragam"].openingSubtitle,
+            openingMode: "intro",
+          }}
+          calculateMetadata={calculateS3E3Metadata}
+        />
+        <Composition
+          id="S3E4-TempatUmum"
+          component={S3E4Composition}
+          durationInFrames={S3_DEFAULT_DURATIONS["S3E4-TempatUmum"]}
+          fps={VIDEO_CONFIG.fps}
+          width={VIDEO_CONFIG.width}
+          height={VIDEO_CONFIG.height}
+          defaultProps={{
+            manifest: null,
+            showSubtitles: true,
+            showCornerLogo: true,
+            enableMissingAudioFallback: true,
+            includeOpeningBumper: true,
+            openingSubtitle:
+              S3_VISUAL_CONFIGS["S3E4-TempatUmum"].openingSubtitle,
+            openingMode: "intro",
+          }}
+          calculateMetadata={calculateS3E4Metadata}
+        />
+        <Composition
+          id="S3E5-MengenalAlam"
+          component={S3E5Composition}
+          durationInFrames={S3_DEFAULT_DURATIONS["S3E5-MengenalAlam"]}
+          fps={VIDEO_CONFIG.fps}
+          width={VIDEO_CONFIG.width}
+          height={VIDEO_CONFIG.height}
+          defaultProps={{
+            manifest: null,
+            showSubtitles: true,
+            showCornerLogo: true,
+            enableMissingAudioFallback: true,
+            includeOpeningBumper: true,
+            openingSubtitle:
+              S3_VISUAL_CONFIGS["S3E5-MengenalAlam"].openingSubtitle,
+            openingMode: "intro",
+          }}
+          calculateMetadata={calculateS3E5Metadata}
+        />
+      </Folder>
+
       <Folder name="Season2">
         <Composition
           id="S2E1-AnggotaTubuh"
@@ -649,6 +930,36 @@ export const RemotionRoot: React.FC = () => {
       </Folder>
 
       <Folder name="Thumbnails">
+        <Still
+          id="ThumbnailS3E1"
+          component={ThumbnailS3E1}
+          width={THUMBNAIL_WIDTH}
+          height={THUMBNAIL_HEIGHT}
+        />
+        <Still
+          id="ThumbnailS3E2"
+          component={ThumbnailS3E2}
+          width={THUMBNAIL_WIDTH}
+          height={THUMBNAIL_HEIGHT}
+        />
+        <Still
+          id="ThumbnailS3E3"
+          component={ThumbnailS3E3}
+          width={THUMBNAIL_WIDTH}
+          height={THUMBNAIL_HEIGHT}
+        />
+        <Still
+          id="ThumbnailS3E4"
+          component={ThumbnailS3E4}
+          width={THUMBNAIL_WIDTH}
+          height={THUMBNAIL_HEIGHT}
+        />
+        <Still
+          id="ThumbnailS3E5"
+          component={ThumbnailS3E5}
+          width={THUMBNAIL_WIDTH}
+          height={THUMBNAIL_HEIGHT}
+        />
         <Still
           id="ThumbnailS2E1"
           component={ThumbnailS2E1}

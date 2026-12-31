@@ -1,0 +1,350 @@
+{
+  "episodeId": "S3E1-NamaKendaraan",
+  "slug": "s3e1",
+  "title": "Mengenal Nama Kendaraan",
+  "subtitle": "Season 3 • Episode 1 • Nama Kendaraan",
+  "fps": 30,
+  "targetDurationSec": 186,
+  "totalDurationSec": 197,
+  "totalDurationInFrames": 5912,
+  "mixedAudioDurationSec": 197.04,
+  "mixedAudioDurationInFrames": 5912,
+  "outroStartSec": 174.18,
+  "voice": "Sulafat",
+  "mixedTrackPublicPath": "audio/mixed/s3/s3e1-mix.mp3",
+  "bgmTrack": "audio/bgm/bgm_playful_soft.mp3",
+  "outroBgmTrack": "audio/bgm/bgm_calm_outro.mp3",
+  "hasFinalTts": false,
+  "realVoCount": 6,
+  "placeholderVoCount": 9,
+  "segments": [
+    {
+      "id": "s3e1_01",
+      "segmentKey": "intro_1",
+      "section": "intro",
+      "topicIndex": -1,
+      "text": "Halo teman-teman! Hari ini Mila dan Bobo sedang berdiri di tepi jalan kota yang tenang.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 0.8,
+      "estimatedDurationSec": 7.5,
+      "actualDurationSec": 8.28,
+      "pauseAfterSec": 2,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_01.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.4,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e1_02",
+      "segmentKey": "intro_2",
+      "section": "intro",
+      "topicIndex": -1,
+      "text": "Wah, di depan kita ada banyak kendaraan yang lewat! Ayo kita kenal lima nama kendaraan bersama Bobo ya.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 11.08,
+      "estimatedDurationSec": 8.5,
+      "actualDurationSec": 11.43,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_02.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_bobo_boing.mp3",
+          "offsetSec": 6.5,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e1_03",
+      "segmentKey": "mobil_1",
+      "section": "learn",
+      "topicIndex": 0,
+      "text": "Lihat, ada kendaraan beroda empat berjalan di jalan raya! Tin... tin... kendaraan apa ini ya teman-teman?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 25.01,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": 11.29,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_03.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_car_horn_soft.mp3",
+          "offsetSec": 4.4,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 11.47,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e1_04",
+      "segmentKey": "mobil_2",
+      "section": "learn",
+      "topicIndex": 0,
+      "text": "Benar! Ini... mo... bil! Ayo ulangi pelan-pelan bersama Mila... mo... bil! Pintar sekali!",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 39.3,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": 14.22,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_04.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        }
+      ]
+    },
+    {
+      "id": "s3e1_05",
+      "segmentKey": "bus_1",
+      "section": "learn",
+      "topicIndex": 1,
+      "text": "Sekarang lihat, ada kendaraan yang lebih besar dari mobil dan punya banyak jendela! Bisa membawa banyak orang bersama-sama. Apa namanya ya?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 56.02,
+      "estimatedDurationSec": 10.5,
+      "actualDurationSec": 15.24,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_05.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.72
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 15.42,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e1_06",
+      "segmentKey": "bus_2",
+      "section": "learn",
+      "topicIndex": 1,
+      "text": "Hebat! Ini... bus! Bus kota besar membawa banyak penumpang jalan-jalan dengan nyaman.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 74.26,
+      "estimatedDurationSec": 8.5,
+      "actualDurationSec": 9.92,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_06.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        }
+      ]
+    },
+    {
+      "id": "s3e1_07",
+      "segmentKey": "kereta_1",
+      "section": "learn",
+      "topicIndex": 2,
+      "text": "Tut... tut... lihat, kendaraan ini panjang sekali dan berjalan di atas rel! Ayo kita melambai! Siapa tahu namanya?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 86.68,
+      "estimatedDurationSec": 10,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_07.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_train_toot_soft.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.76
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 10.2,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e1_08",
+      "segmentKey": "kereta_2",
+      "section": "learn",
+      "topicIndex": 2,
+      "text": "Betul! Ke... re... ta a... pi! Halo kereta api! Bobo melambai ramah saat kereta lewat pelan.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 99.68,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_08.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/s3/sfx_train_toot_soft.mp3",
+          "offsetSec": 4.8,
+          "volumeScale": 0.62
+        }
+      ]
+    },
+    {
+      "id": "s3e1_09",
+      "segmentKey": "sepeda_1",
+      "section": "learn",
+      "topicIndex": 3,
+      "text": "Kring... kring... ada kendaraan kecil beroda dua yang dikayuh pelan memakai kaki! Kendaraan apa ya itu?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 111.68,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_09.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_bike_bell_soft.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.76
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 9.7,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e1_10",
+      "segmentKey": "sepeda_2",
+      "section": "learn",
+      "topicIndex": 3,
+      "text": "Pintar sekali! Ini... se... pe... da! Kring... kring... asyik sekali naik sepeda santai di taman.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 124.18,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_10.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/s3/sfx_bike_bell_soft.mp3",
+          "offsetSec": 4.2,
+          "volumeScale": 0.64
+        }
+      ]
+    },
+    {
+      "id": "s3e1_11",
+      "segmentKey": "pesawat_1",
+      "section": "learn",
+      "topicIndex": 4,
+      "text": "Sekarang ayo tengok ke atas langit! Ada kendaraan bersayap terbang tinggi melewati awan putih. Apa namanya ya teman-teman?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 136.18,
+      "estimatedDurationSec": 10,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_11.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_plane_whoosh_soft.mp3",
+          "offsetSec": 2.8,
+          "volumeScale": 0.74
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 10.2,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e1_12",
+      "segmentKey": "pesawat_2",
+      "section": "learn",
+      "topicIndex": 4,
+      "text": "Yey! Pe... sa... wat! Pesawat terbang tinggi dan tenang di langit biru bersama awan.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 149.18,
+      "estimatedDurationSec": 9,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_12.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/s3/sfx_plane_whoosh_soft.mp3",
+          "offsetSec": 4.2,
+          "volumeScale": 0.62
+        }
+      ]
+    },
+    {
+      "id": "s3e1_13",
+      "segmentKey": "review_1",
+      "section": "review",
+      "topicIndex": 99,
+      "text": "Wah, hari ini kita mengenal lima kendaraan! Ada mobil, bus, kereta api, sepeda, dan pesawat!",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 160.68,
+      "estimatedDurationSec": 10.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_13.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        }
+      ]
+    },
+    {
+      "id": "s3e1_14",
+      "segmentKey": "outro_1",
+      "section": "outro",
+      "topicIndex": 99,
+      "text": "Teman-teman hebat sekali! Nanti kalau jalan-jalan bersama ayah atau ibu, coba sebutkan kendaraan yang lewat ya.",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, cocok untuk anak di bawah 4 tahun",
+      "startSec": 174.18,
+      "estimatedDurationSec": 9,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_14.wav",
+      "sfxCues": []
+    },
+    {
+      "id": "s3e1_15",
+      "segmentKey": "outro_2",
+      "section": "outro",
+      "topicIndex": 99,
+      "text": "Terima kasih sudah bermain bersama Mila dan Bobo. Sampai jumpa lagi! Dadah!",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, cocok untuk anak di bawah 4 tahun",
+      "startSec": 185.18,
+      "estimatedDurationSec": 7,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e1/s3e1_15.wav",
+      "sfxCues": []
+    }
+  ]
+}

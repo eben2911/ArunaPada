@@ -1,0 +1,330 @@
+{
+  "episodeId": "S3E3-PekerjaanSeragam",
+  "slug": "s3e3",
+  "title": "Pekerjaan dari Seragam",
+  "subtitle": "Season 3 • Episode 3 • Pekerjaan dari Seragam",
+  "fps": 30,
+  "targetDurationSec": 182,
+  "totalDurationSec": 182,
+  "totalDurationInFrames": 5462,
+  "mixedAudioDurationSec": 182.04,
+  "mixedAudioDurationInFrames": 5462,
+  "outroStartSec": 150.8,
+  "voice": "Sulafat",
+  "mixedTrackPublicPath": "audio/mixed/s3/s3e3-mix.mp3",
+  "bgmTrack": "audio/bgm/bgm_playful_soft.mp3",
+  "outroBgmTrack": "audio/bgm/bgm_calm_outro.mp3",
+  "hasFinalTts": false,
+  "realVoCount": 0,
+  "placeholderVoCount": 14,
+  "segments": [
+    {
+      "id": "s3e3_01",
+      "segmentKey": "intro_1",
+      "section": "intro",
+      "topicIndex": -1,
+      "text": "Halo teman-teman! Di kota kita ada banyak orang hebat yang setiap hari membantu kita semua.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 0.8,
+      "estimatedDurationSec": 8,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_01.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.4,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e3_02",
+      "segmentKey": "intro_2",
+      "section": "intro",
+      "topicIndex": -1,
+      "text": "Kita bisa mengenali pekerjaan mereka dari seragamnya! Ayo tebak empat profesi bersama Mila dan Bobo ya!",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 10.8,
+      "estimatedDurationSec": 9,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_02.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_uniform_sparkle_soft.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.72
+        }
+      ]
+    },
+    {
+      "id": "s3e3_03",
+      "segmentKey": "dokter_1",
+      "section": "learn",
+      "topicIndex": 0,
+      "text": "Pertama, lihat orang ramah memakai jas putih bersih dan membawa stetoskop di lehernya! Siapa ya namanya?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 22.3,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_03.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_uniform_sparkle_soft.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.74
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 9.7,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e3_04",
+      "segmentKey": "dokter_2",
+      "section": "learn",
+      "topicIndex": 0,
+      "text": "Benar! Ini... dok... ter! Dokter membantu memeriksa dan merawat kita dengan lembut agar cepat sehat kembali.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 34.8,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_04.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/s3/sfx_badge_chime_soft.mp3",
+          "offsetSec": 4.2,
+          "volumeScale": 0.72
+        }
+      ]
+    },
+    {
+      "id": "s3e3_05",
+      "segmentKey": "pemadam_1",
+      "section": "learn",
+      "topicIndex": 1,
+      "text": "Kedua, lihat yang memakai helm kuning pelindung, jaket merah bergaris terang, dan membawa selang air! Siapa ya beliau?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 46.8,
+      "estimatedDurationSec": 10.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_05.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_uniform_sparkle_soft.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.74
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 10.7,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e3_06",
+      "segmentKey": "pemadam_2",
+      "section": "learn",
+      "topicIndex": 1,
+      "text": "Hebat! Pe... ma... dam ke... ba... kar... an! Beliau sigap memadamkan api dan menolong orang dengan berani.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 60.3,
+      "estimatedDurationSec": 10.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_06.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/s3/sfx_badge_chime_soft.mp3",
+          "offsetSec": 5,
+          "volumeScale": 0.72
+        }
+      ]
+    },
+    {
+      "id": "s3e3_07",
+      "segmentKey": "koki_1",
+      "section": "learn",
+      "topicIndex": 2,
+      "text": "Ketiga, lihat seragam ini! Memakai topi tinggi putih, celemek rapi, dan memegang spatula di dekat panci. Siapa ya namanya?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 73.3,
+      "estimatedDurationSec": 10.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_07.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_uniform_sparkle_soft.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.74
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 10.7,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e3_08",
+      "segmentKey": "koki_2",
+      "section": "learn",
+      "topicIndex": 2,
+      "text": "Pintar sekali! Ini... ko... ki! Koki memasak makanan lezat dan bergizi di dapur. Mmm, Bobo jadi lapar ya!",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 86.8,
+      "estimatedDurationSec": 10,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_08.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_boing.mp3",
+          "offsetSec": 6.4,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e3_09",
+      "segmentKey": "polisi_1",
+      "section": "learn",
+      "topicIndex": 3,
+      "text": "Keempat, lihat yang memakai topi dan seragam biru rapi di tepi jalan sambil membawa tanda berhenti! Siapa ya namanya?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 99.3,
+      "estimatedDurationSec": 10.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_09.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_uniform_sparkle_soft.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.74
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 10.7,
+          "volumeScale": 0.68
+        }
+      ]
+    },
+    {
+      "id": "s3e3_10",
+      "segmentKey": "polisi_2",
+      "section": "learn",
+      "topicIndex": 3,
+      "text": "Betul sekali! Ini... po... li... si! Polisi membantu mengatur lalu lintas agar perjalanan semua orang tertib dan aman.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dan terpenggal lembut dalam bahasa Indonesia, low-stimulation",
+      "startSec": 112.8,
+      "estimatedDurationSec": 10,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_10.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        },
+        {
+          "file": "audio/sfx/s3/sfx_badge_chime_soft.mp3",
+          "offsetSec": 4.6,
+          "volumeScale": 0.72
+        }
+      ]
+    },
+    {
+      "id": "s3e3_11",
+      "segmentKey": "review_1",
+      "section": "review",
+      "topicIndex": 99,
+      "text": "Ayo kita ulangi pelan-pelan keempat profesi hebat hari ini! Ada dokter, pemadam kebakaran, koki, dan polisi.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 125.3,
+      "estimatedDurationSec": 10.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_11.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.78
+        }
+      ]
+    },
+    {
+      "id": "s3e3_12",
+      "segmentKey": "review_2",
+      "section": "review",
+      "topicIndex": 99,
+      "text": "Semua pekerjaan sangat berguna dan saling membantu! Terima kasih kepada dokter, pemadam, koki, dan polisi ya.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 138.8,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2.5,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_12.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/s3/sfx_uniform_sparkle_soft.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.7
+        }
+      ]
+    },
+    {
+      "id": "s3e3_13",
+      "segmentKey": "outro_1",
+      "section": "outro",
+      "topicIndex": 99,
+      "text": "Teman-teman hebat sekali hari ini sudah belajar mengenal seragam profesi bersama Mila dan Bobo!",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, cocok untuk anak di bawah 4 tahun",
+      "startSec": 150.8,
+      "estimatedDurationSec": 8.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_13.wav",
+      "sfxCues": []
+    },
+    {
+      "id": "s3e3_14",
+      "segmentKey": "outro_2",
+      "section": "outro",
+      "topicIndex": 99,
+      "text": "Sampai jumpa di petualangan selanjutnya bersama Aruna Pada! Dadah!",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, cocok untuk anak di bawah 4 tahun",
+      "startSec": 161.3,
+      "estimatedDurationSec": 6.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3.5,
+      "ttsCachePath": "cache/tts/s3/s3e3/s3e3_14.wav",
+      "sfxCues": []
+    }
+  ]
+}

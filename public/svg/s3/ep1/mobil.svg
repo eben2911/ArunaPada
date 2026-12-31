@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="Mobil Pastel Ceria Roda Empat">
+<ellipse cx="210" cy="264" rx="164" ry="16" fill="#E6DBC8" opacity="0.75"/>
+    <!-- Badan mobil -->
+    <path d="M 52 198 Q 52 152 94 146 L 128 96 Q 146 74 182 74 L 246 74 Q 282 74 300 98 L 328 144 Q 368 150 368 192 L 368 220 Q 368 234 352 234 L 68 234 Q 52 234 52 218 Z" fill="#E89D93" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Jendela depan & belakang -->
+    <path d="M 136 144 L 154 102 Q 160 92 174 92 L 204 92 L 204 144 Z" fill="#CFE5F5" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 218 92 L 246 92 Q 260 92 270 104 L 296 144 L 218 144 Z" fill="#CFE5F5" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Garis kilau jendela -->
+    <line x1="164" y1="106" x2="152" y2="128" stroke="#FDFBF7" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    <line x1="234" y1="106" x2="224" y2="126" stroke="#FDFBF7" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    <!-- Garis hias samping & gagang pintu -->
+    <line x1="78" y1="190" x2="342" y2="190" stroke="#FFF8EE" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+    <line x1="184" y1="166" x2="202" y2="166" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Lampu depan & belakang -->
+    <circle cx="354" cy="182" r="13" fill="#FFE08A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="54" y="172" width="14" height="22" rx="6" fill="#F5DC93" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Roda empat (2 belakang tampak sebagian + 2 depan utama) -->
+    <circle cx="136" cy="236" r="34" fill="#9A918A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="136" cy="236" r="16" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="136" cy="236" r="6" fill="#5C4742"/>
+    <circle cx="294" cy="236" r="34" fill="#9A918A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="294" cy="236" r="16" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="294" cy="236" r="6" fill="#5C4742"/>
+</svg>

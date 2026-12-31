@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300" role="img" aria-label="Kereta Api Pastel dengan Lokomotif dan Gerbong di Atas Rel">
+<!-- Rel kereta api -->
+    <rect x="20" y="256" width="420" height="12" rx="6" fill="#C9A88A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#E6DBC8" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="48" y="264" width="24" height="10" rx="4"/>
+      <rect x="108" y="264" width="24" height="10" rx="4"/>
+      <rect x="168" y="264" width="24" height="10" rx="4"/>
+      <rect x="228" y="264" width="24" height="10" rx="4"/>
+      <rect x="288" y="264" width="24" height="10" rx="4"/>
+      <rect x="348" y="264" width="24" height="10" rx="4"/>
+      <rect x="400" y="264" width="24" height="10" rx="4"/>
+    </g>
+    <!-- Sambungan gerbong -->
+    <rect x="226" y="196" width="28" height="14" rx="6" fill="#7C6860" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Gerbong belakang -->
+    <rect x="36" y="106" width="194" height="118" rx="22" fill="#B8D8BA" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="96" width="210" height="22" rx="11" fill="#9CC5E3" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="58" y="132" width="42" height="44" rx="10" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="112" y="132" width="42" height="44" rx="10" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="166" y="132" width="42" height="44" rx="10" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="42" y1="194" x2="224" y2="194" stroke="#FFE08A" stroke-width="8" stroke-linecap="round"/>
+    <!-- Lokomotif depan -->
+    <!-- Cerobong asap lucu -->
+    <path d="M 358 118 L 352 72 L 392 72 L 386 118 Z" fill="#E89D93" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="346" y="64" width="52" height="16" rx="8" fill="#FFE08A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Kabin masinis -->
+    <rect x="248" y="84" width="84" height="140" rx="18" fill="#9CC5E3" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="240" y="74" width="100" height="20" rx="10" fill="#F6A992" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="266" y="106" width="48" height="46" rx="10" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Moncong mesin -->
+    <rect x="328" y="124" width="84" height="100" rx="20" fill="#F6A992" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="412" cy="156" r="12" fill="#FFE08A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bemper depan -->
+    <path d="M 406 206 L 434 226 L 406 226 Z" fill="#E89D93" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Roda kereta -->
+    <circle cx="84" cy="232" r="24" fill="#9A918A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="84" cy="232" r="10" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="182" cy="232" r="24" fill="#9A918A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="182" cy="232" r="10" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="290" cy="232" r="26" fill="#9A918A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="290" cy="232" r="11" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="372" cy="232" r="24" fill="#9A918A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="372" cy="232" r="10" fill="#FFE08A" stroke="#7C6860" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

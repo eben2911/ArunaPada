@@ -92,7 +92,7 @@ export function buildSeason2Timeline(
         key: `${seg.id}_sfx_${idx}`,
         src: cue.file,
         startFrame: Math.max(0, startFrame + secToFrames(cue.offsetSec, fps)),
-        durationInFrames: secToFrames(1.8, fps),
+        durationInFrames: secToFrames(2.8, fps),
         volumeScale: cue.volumeScale ?? 1.0,
       });
     });

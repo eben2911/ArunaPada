@@ -102,13 +102,18 @@
       "ttsPublicPath": "audio/tts/s2/s2e3/s2e3_05.wav",
       "sfxCues": [
         {
-          "file": "audio/sfx/sfx_sparkle_correct.mp3",
-          "offsetSec": 0.2,
-          "volumeScale": 0.65
+          "file": "audio/sfx/sfx_bell_gentle.mp3",
+          "offsetSec": 0.1,
+          "volumeScale": 0.8
+        },
+        {
+          "file": "audio/sfx/sfx_bell_gentle.mp3",
+          "offsetSec": 5.2,
+          "volumeScale": 0.62
         },
         {
           "file": "audio/sfx/sfx_bobo_hmm.mp3",
-          "offsetSec": 8.5,
+          "offsetSec": 9.8,
           "volumeScale": 0.7
         }
       ]
@@ -130,6 +135,11 @@
           "file": "audio/sfx/sfx_sparkle_correct.mp3",
           "offsetSec": 0.2,
           "volumeScale": 0.8
+        },
+        {
+          "file": "audio/sfx/sfx_bell_gentle.mp3",
+          "offsetSec": 6.2,
+          "volumeScale": 0.68
         }
       ]
     },
@@ -207,9 +217,9 @@
       "ttsPublicPath": "audio/tts/s2/s2e3/s2e3_10.wav",
       "sfxCues": [
         {
-          "file": "audio/sfx/sfx_bonk_soft.mp3",
-          "offsetSec": 3.8,
-          "volumeScale": 0.65
+          "file": "audio/sfx/sfx_wood_tap_soft.mp3",
+          "offsetSec": 3.4,
+          "volumeScale": 0.75
         }
       ]
     },

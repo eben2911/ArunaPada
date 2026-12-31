@@ -20,6 +20,11 @@ import {
   ThumbnailEpisode3,
   ThumbnailEpisode4,
   ThumbnailEpisode5,
+  ThumbnailS2E1,
+  ThumbnailS2E2,
+  ThumbnailS2E3,
+  ThumbnailS2E4,
+  ThumbnailS2E5,
   type EpisodeOpeningOptions,
 } from "./branding";
 import { hasStaticAudioFile } from "./components/animations/SafeAudio";
@@ -314,14 +319,63 @@ async function loadOptionalS2Manifest(
   return S2_DEFAULT_MANIFESTS[episodeId];
 }
 
+type Season2CompositionProps = Season2EpisodeProps & EpisodeOpeningOptions;
+
+const createSeason2Composition = (
+  episodeId: S2EpisodeId,
+  Inner: React.FC<Season2EpisodeProps>,
+): React.FC<Season2CompositionProps> => {
+  const defaultOpeningSubtitle = S2_VISUAL_CONFIGS[episodeId].openingSubtitle;
+  const WrappedSeason2Episode: React.FC<Season2CompositionProps> = ({
+    includeOpeningBumper = true,
+    openingSubtitle = defaultOpeningSubtitle,
+    openingMode = "intro",
+    showCornerLogo = true,
+    ...episodeProps
+  }) => (
+    <EpisodeWithOpening
+      includeOpeningBumper={includeOpeningBumper}
+      openingSubtitle={openingSubtitle}
+      openingMode={openingMode}
+      showCornerLogo={showCornerLogo}
+      enableMissingAudioFallback={episodeProps.enableMissingAudioFallback}
+    >
+      <Inner {...episodeProps} showCornerLogo={false} />
+    </EpisodeWithOpening>
+  );
+  return WrappedSeason2Episode;
+};
+
+const S2E1Composition = createSeason2Composition(
+  "S2E1-AnggotaTubuh",
+  S2E1AnggotaTubuh,
+);
+const S2E2Composition = createSeason2Composition(
+  "S2E2-AyoBergerak",
+  S2E2AyoBergerak,
+);
+const S2E3Composition = createSeason2Composition(
+  "S2E3-Pancaindra",
+  S2E3Pancaindra,
+);
+const S2E4Composition = createSeason2Composition(
+  "S2E4-PermainanCermin",
+  S2E4PermainanCermin,
+);
+const S2E5Composition = createSeason2Composition(
+  "S2E5-WarnaBentukNyata",
+  S2E5WarnaBentukNyata,
+);
+
 const createCalculateS2Metadata = (
   episodeId: S2EpisodeId,
-): CalculateMetadataFunction<Season2EpisodeProps> => {
+): CalculateMetadataFunction<Season2CompositionProps> => {
   return async ({ props }) => {
     const manifest = await loadOptionalS2Manifest(episodeId, props.manifest);
     const timeline = buildSeason2Timeline(manifest, VIDEO_CONFIG.fps);
     return {
-      durationInFrames: timeline.totalDurationInFrames,
+      durationInFrames:
+        timeline.totalDurationInFrames + getOpeningFrames(props),
       props: {
         ...props,
         manifest,
@@ -337,26 +391,31 @@ const calculateS2E4Metadata = createCalculateS2Metadata("S2E4-PermainanCermin");
 const calculateS2E5Metadata = createCalculateS2Metadata("S2E5-WarnaBentukNyata");
 
 const S2_DEFAULT_DURATIONS: Record<S2EpisodeId, number> = {
-  "S2E1-AnggotaTubuh": buildSeason2Timeline(
-    S2_DEFAULT_MANIFESTS["S2E1-AnggotaTubuh"],
-    VIDEO_CONFIG.fps,
-  ).totalDurationInFrames,
-  "S2E2-AyoBergerak": buildSeason2Timeline(
-    S2_DEFAULT_MANIFESTS["S2E2-AyoBergerak"],
-    VIDEO_CONFIG.fps,
-  ).totalDurationInFrames,
-  "S2E3-Pancaindra": buildSeason2Timeline(
-    S2_DEFAULT_MANIFESTS["S2E3-Pancaindra"],
-    VIDEO_CONFIG.fps,
-  ).totalDurationInFrames,
-  "S2E4-PermainanCermin": buildSeason2Timeline(
-    S2_DEFAULT_MANIFESTS["S2E4-PermainanCermin"],
-    VIDEO_CONFIG.fps,
-  ).totalDurationInFrames,
-  "S2E5-WarnaBentukNyata": buildSeason2Timeline(
-    S2_DEFAULT_MANIFESTS["S2E5-WarnaBentukNyata"],
-    VIDEO_CONFIG.fps,
-  ).totalDurationInFrames,
+  "S2E1-AnggotaTubuh":
+    buildSeason2Timeline(
+      S2_DEFAULT_MANIFESTS["S2E1-AnggotaTubuh"],
+      VIDEO_CONFIG.fps,
+    ).totalDurationInFrames + BUMPER_3S_DURATION_FRAMES,
+  "S2E2-AyoBergerak":
+    buildSeason2Timeline(
+      S2_DEFAULT_MANIFESTS["S2E2-AyoBergerak"],
+      VIDEO_CONFIG.fps,
+    ).totalDurationInFrames + BUMPER_3S_DURATION_FRAMES,
+  "S2E3-Pancaindra":
+    buildSeason2Timeline(
+      S2_DEFAULT_MANIFESTS["S2E3-Pancaindra"],
+      VIDEO_CONFIG.fps,
+    ).totalDurationInFrames + BUMPER_3S_DURATION_FRAMES,
+  "S2E4-PermainanCermin":
+    buildSeason2Timeline(
+      S2_DEFAULT_MANIFESTS["S2E4-PermainanCermin"],
+      VIDEO_CONFIG.fps,
+    ).totalDurationInFrames + BUMPER_3S_DURATION_FRAMES,
+  "S2E5-WarnaBentukNyata":
+    buildSeason2Timeline(
+      S2_DEFAULT_MANIFESTS["S2E5-WarnaBentukNyata"],
+      VIDEO_CONFIG.fps,
+    ).totalDurationInFrames + BUMPER_3S_DURATION_FRAMES,
 };
 
 export const RemotionRoot: React.FC = () => {
@@ -365,7 +424,7 @@ export const RemotionRoot: React.FC = () => {
       <Folder name="Season2">
         <Composition
           id="S2E1-AnggotaTubuh"
-          component={S2E1AnggotaTubuh}
+          component={S2E1Composition}
           durationInFrames={S2_DEFAULT_DURATIONS["S2E1-AnggotaTubuh"]}
           fps={VIDEO_CONFIG.fps}
           width={VIDEO_CONFIG.width}
@@ -375,12 +434,16 @@ export const RemotionRoot: React.FC = () => {
             showSubtitles: true,
             showCornerLogo: true,
             enableMissingAudioFallback: true,
+            includeOpeningBumper: true,
+            openingSubtitle:
+              S2_VISUAL_CONFIGS["S2E1-AnggotaTubuh"].openingSubtitle,
+            openingMode: "intro",
           }}
           calculateMetadata={calculateS2E1Metadata}
         />
         <Composition
           id="S2E2-AyoBergerak"
-          component={S2E2AyoBergerak}
+          component={S2E2Composition}
           durationInFrames={S2_DEFAULT_DURATIONS["S2E2-AyoBergerak"]}
           fps={VIDEO_CONFIG.fps}
           width={VIDEO_CONFIG.width}
@@ -390,12 +453,16 @@ export const RemotionRoot: React.FC = () => {
             showSubtitles: true,
             showCornerLogo: true,
             enableMissingAudioFallback: true,
+            includeOpeningBumper: true,
+            openingSubtitle:
+              S2_VISUAL_CONFIGS["S2E2-AyoBergerak"].openingSubtitle,
+            openingMode: "intro",
           }}
           calculateMetadata={calculateS2E2Metadata}
         />
         <Composition
           id="S2E3-Pancaindra"
-          component={S2E3Pancaindra}
+          component={S2E3Composition}
           durationInFrames={S2_DEFAULT_DURATIONS["S2E3-Pancaindra"]}
           fps={VIDEO_CONFIG.fps}
           width={VIDEO_CONFIG.width}
@@ -405,12 +472,16 @@ export const RemotionRoot: React.FC = () => {
             showSubtitles: true,
             showCornerLogo: true,
             enableMissingAudioFallback: true,
+            includeOpeningBumper: true,
+            openingSubtitle:
+              S2_VISUAL_CONFIGS["S2E3-Pancaindra"].openingSubtitle,
+            openingMode: "intro",
           }}
           calculateMetadata={calculateS2E3Metadata}
         />
         <Composition
           id="S2E4-PermainanCermin"
-          component={S2E4PermainanCermin}
+          component={S2E4Composition}
           durationInFrames={S2_DEFAULT_DURATIONS["S2E4-PermainanCermin"]}
           fps={VIDEO_CONFIG.fps}
           width={VIDEO_CONFIG.width}
@@ -420,12 +491,16 @@ export const RemotionRoot: React.FC = () => {
             showSubtitles: true,
             showCornerLogo: true,
             enableMissingAudioFallback: true,
+            includeOpeningBumper: true,
+            openingSubtitle:
+              S2_VISUAL_CONFIGS["S2E4-PermainanCermin"].openingSubtitle,
+            openingMode: "intro",
           }}
           calculateMetadata={calculateS2E4Metadata}
         />
         <Composition
           id="S2E5-WarnaBentukNyata"
-          component={S2E5WarnaBentukNyata}
+          component={S2E5Composition}
           durationInFrames={S2_DEFAULT_DURATIONS["S2E5-WarnaBentukNyata"]}
           fps={VIDEO_CONFIG.fps}
           width={VIDEO_CONFIG.width}
@@ -435,6 +510,10 @@ export const RemotionRoot: React.FC = () => {
             showSubtitles: true,
             showCornerLogo: true,
             enableMissingAudioFallback: true,
+            includeOpeningBumper: true,
+            openingSubtitle:
+              S2_VISUAL_CONFIGS["S2E5-WarnaBentukNyata"].openingSubtitle,
+            openingMode: "intro",
           }}
           calculateMetadata={calculateS2E5Metadata}
         />
@@ -570,6 +649,36 @@ export const RemotionRoot: React.FC = () => {
       </Folder>
 
       <Folder name="Thumbnails">
+        <Still
+          id="ThumbnailS2E1"
+          component={ThumbnailS2E1}
+          width={THUMBNAIL_WIDTH}
+          height={THUMBNAIL_HEIGHT}
+        />
+        <Still
+          id="ThumbnailS2E2"
+          component={ThumbnailS2E2}
+          width={THUMBNAIL_WIDTH}
+          height={THUMBNAIL_HEIGHT}
+        />
+        <Still
+          id="ThumbnailS2E3"
+          component={ThumbnailS2E3}
+          width={THUMBNAIL_WIDTH}
+          height={THUMBNAIL_HEIGHT}
+        />
+        <Still
+          id="ThumbnailS2E4"
+          component={ThumbnailS2E4}
+          width={THUMBNAIL_WIDTH}
+          height={THUMBNAIL_HEIGHT}
+        />
+        <Still
+          id="ThumbnailS2E5"
+          component={ThumbnailS2E5}
+          width={THUMBNAIL_WIDTH}
+          height={THUMBNAIL_HEIGHT}
+        />
         <Still
           id="ThumbnailEpisode1"
           component={ThumbnailEpisode1}

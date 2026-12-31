@@ -11,6 +11,8 @@ export const THUMBNAIL_HEIGHT = 720;
 export type EpisodeThumbnailFrameProps = {
   /** Nomor episode (1..5) */
   episodeNumber: number;
+  /** Label lencana kanan atas opsional (default: "EPISODE X") */
+  badgeLabel?: string;
   /** Latar ruang bermain atau taman sesuai episode */
   background: "playroom" | "park";
   /** Judul utama besar (singkat & mudah dibaca di layar HP) */
@@ -37,6 +39,7 @@ export type EpisodeThumbnailFrameProps = {
  */
 export const EpisodeThumbnailFrame: React.FC<EpisodeThumbnailFrameProps> = ({
   episodeNumber,
+  badgeLabel,
   background,
   headline,
   headlineSize = 72,
@@ -161,7 +164,7 @@ export const EpisodeThumbnailFrame: React.FC<EpisodeThumbnailFrameProps> = ({
             lineHeight: 1,
           }}
         >
-          EPISODE {episodeNumber}
+          {badgeLabel ?? `EPISODE ${episodeNumber}`}
         </div>
       </div>
 

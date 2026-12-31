@@ -90,6 +90,11 @@
           "file": "audio/sfx/sfx_sparkle_correct.mp3",
           "offsetSec": 0.2,
           "volumeScale": 0.85
+        },
+        {
+          "file": "audio/sfx/sfx_clock_tick_soft.mp3",
+          "offsetSec": 8.6,
+          "volumeScale": 0.82
         }
       ]
     },
@@ -113,7 +118,7 @@
         },
         {
           "file": "audio/sfx/sfx_bobo_hmm.mp3",
-          "offsetSec": 9.5,
+          "offsetSec": 10.9,
           "volumeScale": 0.7
         }
       ]
@@ -158,7 +163,7 @@
         },
         {
           "file": "audio/sfx/sfx_bobo_hmm.mp3",
-          "offsetSec": 9.5,
+          "offsetSec": 13.6,
           "volumeScale": 0.7
         }
       ]
@@ -203,7 +208,7 @@
         },
         {
           "file": "audio/sfx/sfx_bobo_hmm.mp3",
-          "offsetSec": 9.5,
+          "offsetSec": 10.4,
           "volumeScale": 0.7
         }
       ]

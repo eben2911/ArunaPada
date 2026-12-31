@@ -31,5 +31,10 @@ export {
   ThumbnailEpisode3,
   ThumbnailEpisode4,
   ThumbnailEpisode5,
+  ThumbnailS2E1,
+  ThumbnailS2E2,
+  ThumbnailS2E3,
+  ThumbnailS2E4,
+  ThumbnailS2E5,
   type EpisodeThumbnailFrameProps,
 } from "./thumbnails";

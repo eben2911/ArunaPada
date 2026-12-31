@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Potongan Semangka Segitiga Merah">
+<path d="M 160 40 L 278 242 Q 160 296 42 242 Z" fill="#B8D8BA" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 160 48 L 262 224 Q 160 272 58 224 Z" fill="#FFF8EE"/>
+    <path d="M 160 54 L 250 212 Q 160 254 70 212 Z" fill="#E89D93" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="160" cy="128" rx="6" ry="10" fill="#5C4742"/>
+    <ellipse cx="132" cy="166" rx="6" ry="10" transform="rotate(-15 132 166)" fill="#5C4742"/>
+    <ellipse cx="188" cy="166" rx="6" ry="10" transform="rotate(15 188 166)" fill="#5C4742"/>
+    <ellipse cx="160" cy="198" rx="6" ry="10" fill="#5C4742"/>
+    <ellipse cx="114" cy="202" rx="5.5" ry="9" transform="rotate(-20 114 202)" fill="#5C4742"/>
+    <ellipse cx="206" cy="202" rx="5.5" ry="9" transform="rotate(20 206 202)" fill="#5C4742"/>
+</svg>

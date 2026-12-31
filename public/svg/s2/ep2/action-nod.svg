@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Ikon Angguk Kepala">
+<circle cx="160" cy="160" r="134" fill="#FFF8EE" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="160" cy="160" r="64" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="138" cy="154" r="7" fill="#5C4742"/>
+    <circle cx="182" cy="154" r="7" fill="#5C4742"/>
+    <path d="M 142 178 Q 160 192 178 178" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 160 48 L 160 76 M 146 62 L 160 48 L 174 62" fill="none" stroke="#B8D8BA" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 160 272 L 160 244 M 146 258 L 160 272 L 174 258" fill="none" stroke="#B8D8BA" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

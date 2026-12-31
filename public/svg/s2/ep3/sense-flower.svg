@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Bunga Harum Pastel">
+<path d="M 160 174 L 160 282" stroke="#B8D8BA" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 160 174 L 160 282" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="122" cy="236" rx="34" ry="18" transform="rotate(-24 122 236)" fill="#A9D6B5" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="198" cy="244" rx="34" ry="18" transform="rotate(24 198 244)" fill="#B8D8BA" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="160" cy="90" r="34" fill="#F0C4CC" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="210" cy="126" r="34" fill="#F6A992" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="190" cy="180" r="34" fill="#F0C4CC" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="130" cy="180" r="34" fill="#F6A992" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="110" cy="126" r="34" fill="#F0C4CC" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="160" cy="140" r="34" fill="#FFE08A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="150" cy="136" r="4" fill="#5C4742"/>
+    <circle cx="170" cy="136" r="4" fill="#5C4742"/>
+    <path d="M 150 148 Q 160 156 170 148" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 118 48 Q 108 32 122 20" fill="none" stroke="#C7B8DE" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 202 48 Q 212 32 198 20" fill="none" stroke="#C7B8DE" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Cermin Kedip Pelan">
+<circle cx="160" cy="160" r="128" fill="#FFF8EE" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 80 158 Q 112 184 144 158" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 176 158 Q 208 184 240 158" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="112" cy="116" r="9" fill="#FFE08A"/>
+    <circle cx="208" cy="116" r="9" fill="#FFE08A"/>
+    <circle cx="160" cy="96" r="11" fill="#F6A992"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Telinga dan Gelombang Dengar">
+<rect x="26" y="42" width="268" height="236" rx="52" fill="#FFF8EE" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 118 88 C 68 88, 56 146, 74 190 C 86 220, 110 236, 132 224 C 148 214, 146 188, 136 170 C 128 156, 134 140, 142 124 C 150 106, 138 88, 118 88 Z" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 114 114 C 90 116, 86 154, 98 178 C 106 194, 120 196, 124 182" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 178 134 Q 198 160 178 186" fill="none" stroke="#9CC5E3" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 206 116 Q 236 160 206 204" fill="none" stroke="#F6A992" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 234 98 Q 272 160 234 222" fill="none" stroke="#B8D8BA" stroke-width="7" stroke-linecap="round"/>
+</svg>

@@ -1,7 +1,20 @@
-node_modules
-dist
-.DS_Store
-.env
+# Dependensi & build artifacts
+node_modules/
+dist/
+.cache/
+.remotion/
 
-# Ignore the output video from Git but not videos you import into src/.
-out
+# Output video hasil render lokal & file media sementara
+out/
+*.mp4
+*.tmp.*
+*.log
+
+# File kredensial & environment lokal (WAJIB tidak ikut ke repo publik)
+.env
+.env.*
+!.env.example
+
+# File sistem OS
+.DS_Store
+Thumbs.db

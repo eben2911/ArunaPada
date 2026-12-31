@@ -1,0 +1,227 @@
+{
+  "generatedAt": "2026-12-27T11:33:53.328Z",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Sulafat",
+  "fps": 30,
+  "format": "wav",
+  "totalDurationInSeconds": 199.02,
+  "totalDurationInFrames": 5981,
+  "items": [
+    {
+      "id": "ep3_01",
+      "file": "ep3_01.wav",
+      "publicPath": "audio/tts/ep3/ep3_01.wav",
+      "text": "Halo teman-teman! Wah, ruang bermain Mila dan Bobo berantakan sekali!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.41,
+      "durationInFrames": 193
+    },
+    {
+      "id": "ep3_02",
+      "file": "ep3_02.wav",
+      "publicPath": "audio/tts/ep3/ep3_02.wav",
+      "text": "Lihat, ada dua kotak mainan. Satu kotak besar, dan satu kotak kecil.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 10.31,
+      "durationInFrames": 310
+    },
+    {
+      "id": "ep3_03",
+      "file": "ep3_03.wav",
+      "publicPath": "audio/tts/ep3/ep3_03.wav",
+      "text": "Ayo bantu Bobo membereskan mainannya sesuai ukuran ya!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 5.54,
+      "durationInFrames": 167
+    },
+    {
+      "id": "ep3_04",
+      "file": "ep3_04.wav",
+      "publicPath": "audio/tts/ep3/ep3_04.wav",
+      "text": "Pertama, ada boneka gajah! Wah, boneka gajahnya besar sekali.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 9,
+      "durationInFrames": 270
+    },
+    {
+      "id": "ep3_05",
+      "file": "ep3_05.wav",
+      "publicPath": "audio/tts/ep3/ep3_05.wav",
+      "text": "Eh, Bobo mendorong gajah ke kotak kecil... bonk! Tidak muat! Kotak mana yang muat ya?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 10.83,
+      "durationInFrames": 325
+    },
+    {
+      "id": "ep3_06",
+      "file": "ep3_06.wav",
+      "publicPath": "audio/tts/ep3/ep3_06.wav",
+      "text": "Kotak besar! Benar sekali! Gajah yang besar masuk ke kotak... besar!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 8.59,
+      "durationInFrames": 258
+    },
+    {
+      "id": "ep3_07",
+      "file": "ep3_07.wav",
+      "publicPath": "audio/tts/ep3/ep3_07.wav",
+      "text": "Yey! Satu mainan sudah rapi! Bobo senang sekali!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.89,
+      "durationInFrames": 207
+    },
+    {
+      "id": "ep3_08",
+      "file": "ep3_08.wav",
+      "publicPath": "audio/tts/ep3/ep3_08.wav",
+      "text": "Sekarang ada mobil-mobilan! Lihat, mobilnya mungil dan kecil.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 8.33,
+      "durationInFrames": 250
+    },
+    {
+      "id": "ep3_09",
+      "file": "ep3_09.wav",
+      "publicPath": "audio/tts/ep3/ep3_09.wav",
+      "text": "Bobo menaruhnya di kotak besar... wah, terlalu luas! Kotak mana yang pas untuk mobil kecil?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 11.02,
+      "durationInFrames": 331
+    },
+    {
+      "id": "ep3_10",
+      "file": "ep3_10.wav",
+      "publicPath": "audio/tts/ep3/ep3_10.wav",
+      "text": "Kotak kecil! Hebat! Mobil yang kecil masuk ke kotak... kecil!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 8.24,
+      "durationInFrames": 248
+    },
+    {
+      "id": "ep3_11",
+      "file": "ep3_11.wav",
+      "publicPath": "audio/tts/ep3/ep3_11.wav",
+      "text": "Asyik! Sudah dua mainan yang rapi! Bobo bertepuk tangan!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.15,
+      "durationInFrames": 185
+    },
+    {
+      "id": "ep3_12",
+      "file": "ep3_12.wav",
+      "publicPath": "audio/tts/ep3/ep3_12.wav",
+      "text": "Lanjut yuk! Ada bola pantai! Wah, bola pantainya besar sekali.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 9.74,
+      "durationInFrames": 293
+    },
+    {
+      "id": "ep3_13",
+      "file": "ep3_13.wav",
+      "publicPath": "audio/tts/ep3/ep3_13.wav",
+      "text": "Bobo mencoba memasukkan ke kotak kecil... bonk! Memantul keluar! Ke kotak mana ya?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 10.09,
+      "durationInFrames": 303
+    },
+    {
+      "id": "ep3_14",
+      "file": "ep3_14.wav",
+      "publicPath": "audio/tts/ep3/ep3_14.wav",
+      "text": "Kotak besar! Pintar sekali! Bola yang besar masuk ke kotak... besar!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 9.36,
+      "durationInFrames": 281
+    },
+    {
+      "id": "ep3_15",
+      "file": "ep3_15.wav",
+      "publicPath": "audio/tts/ep3/ep3_15.wav",
+      "text": "Hore! Tinggal satu mainan lagi, ruang bermain hampir rapi!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.18,
+      "durationInFrames": 186
+    },
+    {
+      "id": "ep3_16",
+      "file": "ep3_16.wav",
+      "publicPath": "audio/tts/ep3/ep3_16.wav",
+      "text": "Mainan terakhir! Ada bebek karet kuning yang lucu dan kecil.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.84,
+      "durationInFrames": 236
+    },
+    {
+      "id": "ep3_17",
+      "file": "ep3_17.wav",
+      "publicPath": "audio/tts/ep3/ep3_17.wav",
+      "text": "Hmm, Bobo melihat kotak besar lagi... terlalu luas ya, Bobo? Ke kotak mana sebaiknya?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 8.66,
+      "durationInFrames": 260
+    },
+    {
+      "id": "ep3_18",
+      "file": "ep3_18.wav",
+      "publicPath": "audio/tts/ep3/ep3_18.wav",
+      "text": "Kotak kecil! Betul! Bebek yang kecil masuk ke kotak... kecil!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.27,
+      "durationInFrames": 219
+    },
+    {
+      "id": "ep3_19",
+      "file": "ep3_19.wav",
+      "publicPath": "audio/tts/ep3/ep3_19.wav",
+      "text": "Yey! Semua mainan sudah dibereskan! Ruang bermain jadi bersih dan rapi!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.26,
+      "durationInFrames": 218
+    },
+    {
+      "id": "ep3_20",
+      "file": "ep3_20.wav",
+      "publicPath": "audio/tts/ep3/ep3_20.wav",
+      "text": "Hari ini kita belajar ukuran! Gajah dan bola itu besar. Mobil dan bebek itu kecil.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 12.79,
+      "durationInFrames": 384
+    },
+    {
+      "id": "ep3_21",
+      "file": "ep3_21.wav",
+      "publicPath": "audio/tts/ep3/ep3_21.wav",
+      "text": "Tebakan terakhir ya... lihat gajah dan bebek ini. Mana yang lebih besar?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.86,
+      "durationInFrames": 206
+    },
+    {
+      "id": "ep3_22",
+      "file": "ep3_22.wav",
+      "publicPath": "audio/tts/ep3/ep3_22.wav",
+      "text": "Benar! Boneka gajah lebih besar! Tepuk tangan untuk teman-teman!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.62,
+      "durationInFrames": 229
+    },
+    {
+      "id": "ep3_23",
+      "file": "ep3_23.wav",
+      "publicPath": "audio/tts/ep3/ep3_23.wav",
+      "text": "Teman-teman hebat sekali hari ini! Jangan lupa bereskan mainan setelah bermain ya!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.88,
+      "durationInFrames": 207
+    },
+    {
+      "id": "ep3_24",
+      "file": "ep3_24.wav",
+      "publicPath": "audio/tts/ep3/ep3_24.wav",
+      "text": "Sampai jumpa di petualangan berikutnya bersama Mila dan Bobo! Dadah!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.16,
+      "durationInFrames": 215
+    }
+  ]
+}

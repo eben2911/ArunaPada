@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Hidung Mungil">
+<circle cx="160" cy="160" r="126" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="92" cy="186" rx="28" ry="18" fill="#F0C4CC" opacity="0.75"/>
+    <ellipse cx="228" cy="186" rx="28" ry="18" fill="#F0C4CC" opacity="0.75"/>
+    <path d="M 142 126 Q 130 168 144 186 Q 160 202 176 186 Q 190 168 178 126" fill="#F6A992" opacity="0.55"/>
+    <path d="M 148 120 Q 136 164 146 182 Q 160 198 174 182 Q 184 164 172 120" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="147" cy="176" r="4.5" fill="#856E67"/>
+    <circle cx="173" cy="176" r="4.5" fill="#856E67"/>
+    <circle cx="160" cy="158" r="48" fill="none" stroke="#FFE08A" stroke-width="6" stroke-dasharray="10 10"/>
+</svg>

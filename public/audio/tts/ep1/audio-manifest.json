@@ -1,0 +1,227 @@
+{
+  "generatedAt": "2026-12-27T06:45:28.503Z",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Sulafat",
+  "fps": 30,
+  "format": "wav",
+  "totalDurationInSeconds": 163.44,
+  "totalDurationInFrames": 4913,
+  "items": [
+    {
+      "id": "ep1_01",
+      "file": "ep1_01.wav",
+      "publicPath": "audio/tts/ep1/ep1_01.wav",
+      "text": "Halo teman-teman! Aku Mila, dan ini Bobo.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, menyapa hangat sambil tersenyum",
+      "durationInSeconds": 5.44,
+      "durationInFrames": 164
+    },
+    {
+      "id": "ep1_02",
+      "file": "ep1_02.wav",
+      "publicPath": "audio/tts/ep1/ep1_02.wav",
+      "text": "Wah, lihat! Ada kotak kejutan besar di sini.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, nada kagum yang hangat",
+      "durationInSeconds": 5.7,
+      "durationInFrames": 171
+    },
+    {
+      "id": "ep1_03",
+      "file": "ep1_03.wav",
+      "publicPath": "audio/tts/ep1/ep1_03.wav",
+      "text": "Di dalamnya ada teman hewan. Ayo kita tebak suaranya bersama!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, mengajak bermain dengan ramah",
+      "durationInSeconds": 5.64,
+      "durationInFrames": 170
+    },
+    {
+      "id": "ep1_04",
+      "file": "ep1_04.wav",
+      "publicPath": "audio/tts/ep1/ep1_04.wav",
+      "text": "Dengarkan baik-baik ya... suara siapa ini?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, nada penasaran lembut",
+      "durationInSeconds": 4.19,
+      "durationInFrames": 126
+    },
+    {
+      "id": "ep1_05",
+      "file": "ep1_05.wav",
+      "publicPath": "audio/tts/ep1/ep1_05.wav",
+      "text": "Ayo kita buka kotaknya! Satu... dua... tiga!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, berhitung pelan dan bersemangat lembut",
+      "durationInSeconds": 8.84,
+      "durationInFrames": 266
+    },
+    {
+      "id": "ep1_06",
+      "file": "ep1_06.wav",
+      "publicPath": "audio/tts/ep1/ep1_06.wav",
+      "text": "Kucing! Benar sekali, ini kucing! Suaranya... meong!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, gembira memuji dan menirukan suara meong dengan manis",
+      "durationInSeconds": 8.64,
+      "durationInFrames": 260
+    },
+    {
+      "id": "ep1_07",
+      "file": "ep1_07.wav",
+      "publicPath": "audio/tts/ep1/ep1_07.wav",
+      "text": "Lihat, Bobo melambai pada kucing! Halo kucing!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, hangat dan menyapa manis",
+      "durationInSeconds": 5.97,
+      "durationInFrames": 180
+    },
+    {
+      "id": "ep1_08",
+      "file": "ep1_08.wav",
+      "publicPath": "audio/tts/ep1/ep1_08.wav",
+      "text": "Kotaknya bergoyang lagi! Siapa ya di dalam?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, nada penasaran ceria",
+      "durationInSeconds": 4.83,
+      "durationInFrames": 145
+    },
+    {
+      "id": "ep1_09",
+      "file": "ep1_09.wav",
+      "publicPath": "audio/tts/ep1/ep1_09.wav",
+      "text": "Sudah bisa tebak? Ayo buka! Satu... dua... tiga!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, berhitung pelan dengan antusias lembut",
+      "durationInSeconds": 9.03,
+      "durationInFrames": 271
+    },
+    {
+      "id": "ep1_10",
+      "file": "ep1_10.wav",
+      "publicPath": "audio/tts/ep1/ep1_10.wav",
+      "text": "Bebek! Hebat! Ini bebek kuning. Suaranya... kwek kwek!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, gembira memuji dan menirukan suara kwek kwek dengan lucu lembut",
+      "durationInSeconds": 7.33,
+      "durationInFrames": 220
+    },
+    {
+      "id": "ep1_11",
+      "file": "ep1_11.wav",
+      "publicPath": "audio/tts/ep1/ep1_11.wav",
+      "text": "Ayo goyangkan tangan seperti bebek! Kwek... kwek!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, mengajak bergerak dengan ceria lembut",
+      "durationInSeconds": 5.98,
+      "durationInFrames": 180
+    },
+    {
+      "id": "ep1_12",
+      "file": "ep1_12.wav",
+      "publicPath": "audio/tts/ep1/ep1_12.wav",
+      "text": "Wah, ada lagi! Dengarkan suaranya yang besar ya...",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, penasaran hangat",
+      "durationInSeconds": 6.12,
+      "durationInFrames": 184
+    },
+    {
+      "id": "ep1_13",
+      "file": "ep1_13.wav",
+      "publicPath": "audio/tts/ep1/ep1_13.wav",
+      "text": "Hewan apa ya? Ayo kita buka! Satu... dua... tiga!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, berhitung pelan dengan ramah",
+      "durationInSeconds": 8.85,
+      "durationInFrames": 266
+    },
+    {
+      "id": "ep1_14",
+      "file": "ep1_14.wav",
+      "publicPath": "audio/tts/ep1/ep1_14.wav",
+      "text": "Sapi! Yey, ini sapi! Suaranya... moooo!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, ceria memuji dan menirukan suara moooo panjang lembut",
+      "durationInSeconds": 9.09,
+      "durationInFrames": 273
+    },
+    {
+      "id": "ep1_15",
+      "file": "ep1_15.wav",
+      "publicPath": "audio/tts/ep1/ep1_15.wav",
+      "text": "Besar sekali ya sapinya! Bobo suka sapi!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, hangat dan ramah",
+      "durationInSeconds": 5.37,
+      "durationInFrames": 162
+    },
+    {
+      "id": "ep1_16",
+      "file": "ep1_16.wav",
+      "publicPath": "audio/tts/ep1/ep1_16.wav",
+      "text": "Satu kotak terakhir! Lihat, kotaknya melompat-lompat!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, antusias lembut",
+      "durationInSeconds": 5.79,
+      "durationInFrames": 174
+    },
+    {
+      "id": "ep1_17",
+      "file": "ep1_17.wav",
+      "publicPath": "audio/tts/ep1/ep1_17.wav",
+      "text": "Siapa yang suka melompat? Satu... dua... tiga!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, berhitung pelan dan penasaran ceria",
+      "durationInSeconds": 6.46,
+      "durationInFrames": 194
+    },
+    {
+      "id": "ep1_18",
+      "file": "ep1_18.wav",
+      "publicPath": "audio/tts/ep1/ep1_18.wav",
+      "text": "Katak! Pintar sekali! Ini katak hijau. Suaranya... krok krok!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, bangga memuji dan menirukan suara krok krok dengan lembut",
+      "durationInSeconds": 8.31,
+      "durationInFrames": 250
+    },
+    {
+      "id": "ep1_19",
+      "file": "ep1_19.wav",
+      "publicPath": "audio/tts/ep1/ep1_19.wav",
+      "text": "Ayo melompat seperti katak bersama Bobo! Lompat... lompat!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, mengajak melompat dengan gembira lembut",
+      "durationInSeconds": 8.2,
+      "durationInFrames": 246
+    },
+    {
+      "id": "ep1_20",
+      "file": "ep1_20.wav",
+      "publicPath": "audio/tts/ep1/ep1_20.wav",
+      "text": "Wah, hari ini kita bertemu empat hewan! Ada kucing, bebek, sapi, dan katak.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, menyebutkan empat hewan satu per satu dengan jeda jelas",
+      "durationInSeconds": 10.6,
+      "durationInFrames": 318
+    },
+    {
+      "id": "ep1_21",
+      "file": "ep1_21.wav",
+      "publicPath": "audio/tts/ep1/ep1_21.wav",
+      "text": "Tebakan terakhir ya... mana yang bersuara ini?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, nada kuis lembut dan mengajak berpikir",
+      "durationInSeconds": 4.86,
+      "durationInFrames": 146
+    },
+    {
+      "id": "ep1_22",
+      "file": "ep1_22.wav",
+      "publicPath": "audio/tts/ep1/ep1_22.wav",
+      "text": "Betul! Itu bebek! Tepuk tangan untuk teman-teman!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, sangat bangga dan hangat merayakan",
+      "durationInSeconds": 6.25,
+      "durationInFrames": 188
+    },
+    {
+      "id": "ep1_23",
+      "file": "ep1_23.wav",
+      "publicPath": "audio/tts/ep1/ep1_23.wav",
+      "text": "Teman-teman hebat sekali hari ini! Terima kasih sudah bermain bersama Mila dan Bobo.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, tulus, tenang, dan penuh kasih",
+      "durationInSeconds": 7.5,
+      "durationInFrames": 225
+    },
+    {
+      "id": "ep1_24",
+      "file": "ep1_24.wav",
+      "publicPath": "audio/tts/ep1/ep1_24.wav",
+      "text": "Sampai jumpa di petualangan berikutnya ya! Dadah!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, berpamitan hangat dan lembut",
+      "durationInSeconds": 4.45,
+      "durationInFrames": 134
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Jam Dinding Lingkaran Kuning">
+<circle cx="160" cy="160" r="124" fill="#FFE08A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="160" cy="160" r="98" fill="#FFF8EE" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="160" cy="82" r="7" fill="#5C4742"/>
+    <circle cx="238" cy="160" r="7" fill="#5C4742"/>
+    <circle cx="160" cy="238" r="7" fill="#5C4742"/>
+    <circle cx="82" cy="160" r="7" fill="#5C4742"/>
+    <line x1="160" y1="160" x2="160" y2="106" stroke="#5C4742" stroke-width="9" stroke-linecap="round"/>
+    <line x1="160" y1="160" x2="206" y2="160" stroke="#F6A992" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="160" cy="160" r="12" fill="#F6A992" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

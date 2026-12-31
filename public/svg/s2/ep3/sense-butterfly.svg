@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Kupu-kupu Pastel">
+<ellipse cx="96" cy="126" rx="64" ry="52" transform="rotate(-18 96 126)" fill="#FFE08A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="224" cy="126" rx="64" ry="52" transform="rotate(18 224 126)" fill="#FFE08A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="106" cy="204" rx="48" ry="40" transform="rotate(16 106 204)" fill="#F6A992" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="214" cy="204" rx="48" ry="40" transform="rotate(-16 214 204)" fill="#F6A992" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="94" cy="124" r="18" fill="#FFF8EE" opacity="0.8"/>
+    <circle cx="226" cy="124" r="18" fill="#FFF8EE" opacity="0.8"/>
+    <circle cx="106" cy="204" r="12" fill="#FFF8EE" opacity="0.75"/>
+    <circle cx="214" cy="204" r="12" fill="#FFF8EE" opacity="0.75"/>
+    <rect x="146" y="106" width="28" height="122" rx="14" fill="#BFA082" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="160" cy="96" r="20" fill="#D9C3AC" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 152 78 Q 134 46 118 54" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 168 78 Q 186 46 202 54" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="118" cy="54" r="6" fill="#F6A992" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="202" cy="54" r="6" fill="#F6A992" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Ikon Geleng Kepala">
+<circle cx="160" cy="160" r="134" fill="#FFF8EE" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="160" cy="160" r="62" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="138" cy="154" r="7" fill="#5C4742"/>
+    <circle cx="182" cy="154" r="7" fill="#5C4742"/>
+    <path d="M 144 178 Q 160 188 176 178" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 48 160 L 78 160 M 62 146 L 48 160 L 62 174" fill="none" stroke="#F6A992" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 272 160 L 242 160 M 258 146 L 272 160 L 258 174" fill="none" stroke="#F6A992" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

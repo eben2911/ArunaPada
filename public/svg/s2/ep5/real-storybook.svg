@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Buku Cerita Persegi Panjang Hijau">
+<rect x="24" y="66" width="272" height="188" rx="24" fill="#B8D8BA" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="24" y="66" width="44" height="188" rx="18" fill="#A9D6B5" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="88" y="96" width="180" height="72" rx="14" fill="#FFF8EE" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="132" cy="132" r="18" fill="#FFE08A" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 166 122 L 246 122 M 166 144 L 228 144" stroke="#5C4742" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 96 200 L 258 200 M 96 222 L 216 222" stroke="#FFF8EE" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+    <path d="M 232 66 L 232 104 L 244 94 L 256 104 L 256 66 Z" fill="#F6A992" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

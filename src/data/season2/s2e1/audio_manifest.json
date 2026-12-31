@@ -1,0 +1,325 @@
+{
+  "episodeId": "S2E1-AnggotaTubuh",
+  "slug": "s2e1",
+  "title": "Mengenal Anggota Tubuh",
+  "subtitle": "Season 2 • Episode 1 • Anggota Tubuh",
+  "fps": 30,
+  "targetDurationSec": 180,
+  "totalDurationSec": 207,
+  "totalDurationInFrames": 6210,
+  "outroStartSec": 186.34,
+  "voice": "Sulafat",
+  "mixedTrackPublicPath": "audio/mixed/s2/s2e1-mix.mp3",
+  "bgmTrack": "audio/bgm/bgm_playful_soft.mp3",
+  "outroBgmTrack": "audio/bgm/bgm_calm_outro.mp3",
+  "hasFinalTts": true,
+  "segments": [
+    {
+      "id": "s2e1_01",
+      "segmentKey": "intro_1",
+      "section": "intro",
+      "topicIndex": -1,
+      "text": "Halo teman-teman! Selamat datang kembali bersama Mila dan Bobo di Aruna Pada.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 0.8,
+      "estimatedDurationSec": 6.2,
+      "actualDurationSec": 6.48,
+      "pauseAfterSec": 2,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_01.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.4,
+          "volumeScale": 0.7
+        }
+      ]
+    },
+    {
+      "id": "s2e1_02",
+      "segmentKey": "intro_2",
+      "section": "intro",
+      "topicIndex": -1,
+      "text": "Hari ini kita akan bermain sambil mengenal lima anggota tubuh kita yang hebat.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 9.28,
+      "estimatedDurationSec": 6.5,
+      "actualDurationSec": 7.97,
+      "pauseAfterSec": 2,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_02.wav",
+      "sfxCues": []
+    },
+    {
+      "id": "s2e1_03",
+      "segmentKey": "intro_3",
+      "section": "intro",
+      "topicIndex": -1,
+      "text": "Ada mata, hidung, telinga, tangan, dan kaki. Ayo kita mulai pelan-pelan ya!",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 19.25,
+      "estimatedDurationSec": 5.5,
+      "actualDurationSec": 12.04,
+      "pauseAfterSec": 2,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_03.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_bobo_boing.mp3",
+          "offsetSec": 5,
+          "volumeScale": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s2e1_04",
+      "segmentKey": "eyes_1",
+      "section": "learn",
+      "topicIndex": 0,
+      "text": "Pertama... ini mata! Mata kita berkedip lembut. Coba teman-teman tunjuk matanya pelan-pelan.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 33.29,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": 9.93,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_04.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s2e1_05",
+      "segmentKey": "eyes_2",
+      "section": "learn",
+      "topicIndex": 0,
+      "text": "Hebat sekali! Itu mata. Kita memakai mata untuk melihat ayah, ibu, dan mainan.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 46.22,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": 10.94,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_05.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s2e1_06",
+      "segmentKey": "nose_1",
+      "section": "learn",
+      "topicIndex": 1,
+      "text": "Sekarang yang kedua... ini hidung! Hidung ada di tengah wajah. Mana hidung teman-teman?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 60.16,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": 11.04,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_06.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s2e1_07",
+      "segmentKey": "nose_2",
+      "section": "learn",
+      "topicIndex": 1,
+      "text": "Pintar! Itu hidung. Bobo menyentuh hidungnya dengan lembut. Hidung untuk bernapas dan mencium wangi.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 74.2,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": 11.9,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_07.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s2e1_08",
+      "segmentKey": "ears_1",
+      "section": "learn",
+      "topicIndex": 2,
+      "text": "Ketiga... ini telinga! Ada satu di kiri, dan satu di kanan. Coba pegang telinga teman-teman.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 89.1,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": 9.82,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_08.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s2e1_09",
+      "segmentKey": "ears_2",
+      "section": "learn",
+      "topicIndex": 2,
+      "text": "Benar sekali! Itu telinga. Kita memakai telinga untuk mendengarkan suara lembut dan lagu.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 101.92,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": 9.79,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_09.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s2e1_10",
+      "segmentKey": "hands_1",
+      "section": "learn",
+      "topicIndex": 3,
+      "text": "Keempat... ini tangan! Lihat, Mila dan Bobo punya dua tangan. Ayo angkat tangan teman-teman!",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 114.71,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": 10.06,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_10.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s2e1_11",
+      "segmentKey": "hands_2",
+      "section": "learn",
+      "topicIndex": 3,
+      "text": "Wah, hebat! Tangan bisa melambai, memeluk, dan memegang mainan dengan sayang.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 127.77,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": 9.24,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_11.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s2e1_12",
+      "segmentKey": "feet_1",
+      "section": "learn",
+      "topicIndex": 4,
+      "text": "Kelima... ini kaki! Kaki ada di paling bawah. Coba lihat kaki mungil teman-teman ya.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 140.01,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": 11.58,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_12.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s2e1_13",
+      "segmentKey": "feet_2",
+      "section": "learn",
+      "topicIndex": 4,
+      "text": "Yey! Itu kaki. Kaki membantu kita berjalan pelan dan melangkah dengan gembira.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 154.59,
+      "estimatedDurationSec": 9.5,
+      "actualDurationSec": 10.11,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_13.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.8
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_boing.mp3",
+          "offsetSec": 4.5,
+          "volumeScale": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s2e1_14",
+      "segmentKey": "review_1",
+      "section": "review",
+      "topicIndex": 99,
+      "text": "Wah, hari ini kita mengenal lima anggota tubuh! Mata, hidung, telinga, tangan, dan kaki.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 167.7,
+      "estimatedDurationSec": 8.5,
+      "actualDurationSec": 15.64,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_14.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s2e1_15",
+      "segmentKey": "outro_1",
+      "section": "outro",
+      "topicIndex": 99,
+      "text": "Teman-teman hebat sekali hari ini! Terima kasih sudah belajar bersama Mila dan Bobo.",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, cocok untuk anak di bawah 4 tahun",
+      "startSec": 186.34,
+      "estimatedDurationSec": 7.2,
+      "actualDurationSec": 8.09,
+      "pauseAfterSec": 2,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_15.wav",
+      "sfxCues": []
+    },
+    {
+      "id": "s2e1_16",
+      "segmentKey": "outro_2",
+      "section": "outro",
+      "topicIndex": 99,
+      "text": "Sampai jumpa di langkah kecil berikutnya ya! Dadah!",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, cocok untuk anak di bawah 4 tahun",
+      "startSec": 196.43,
+      "estimatedDurationSec": 5.5,
+      "actualDurationSec": 5.45,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e1/s2e1_16.wav",
+      "sfxCues": []
+    }
+  ]
+}

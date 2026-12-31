@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Ikon Hentak Kaki">
+<circle cx="160" cy="160" r="134" fill="#FFF8EE" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="160" cy="236" rx="92" ry="18" fill="none" stroke="#B8D8BA" stroke-width="6"/>
+    <ellipse cx="160" cy="236" rx="64" ry="11" fill="none" stroke="#A9D6B5" stroke-width="5"/>
+    <ellipse cx="116" cy="216" rx="36" ry="22" fill="#FFE08A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="206" cy="168" rx="36" ry="22" transform="rotate(-14 206 168)" fill="#F6A992" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 206 110 L 206 136 M 192 124 L 206 138 L 220 124" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

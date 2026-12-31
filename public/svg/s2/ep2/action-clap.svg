@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Ikon Tepuk Tangan">
+<circle cx="160" cy="160" r="134" fill="#FFF8EE" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(122, 192) rotate(24)">
+      <rect x="-24" y="-66" width="48" height="98" rx="24" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(198, 192) rotate(-24)">
+      <rect x="-24" y="-66" width="48" height="98" rx="24" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M 160 66 L 160 96" stroke="#F6A992" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 118 82 L 136 106" stroke="#FFE08A" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 202 82 L 184 106" stroke="#FFE08A" stroke-width="8" stroke-linecap="round"/>
+</svg>

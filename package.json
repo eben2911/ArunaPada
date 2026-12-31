@@ -9,24 +9,32 @@
   },
   "private": true,
   "dependencies": {
+    "@google/genai": "^3.12.0",
     "@remotion/cli": "4.0.551",
+    "@remotion/google-fonts": "4.0.551",
+    "dotenv": "^18.0.10",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.551"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.551",
+    "@types/node": "^26.6.12",
     "@types/react": "19.3.0",
     "@types/web": "0.0.166",
     "eslint": "10.15.0",
     "prettier": "3.8.1",
+    "tsx": "^4.23.16",
     "typescript": "5.9.3"
   },
   "scripts": {
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "tts": "tsx scripts/generate-tts.ts",
+    "tts:test": "tsx scripts/generate-tts.ts scripts/test-tts.json",
+    "normalize-audio": "tsx scripts/normalize-audio.ts"
   },
   "allowScripts": {
     "esbuild": false

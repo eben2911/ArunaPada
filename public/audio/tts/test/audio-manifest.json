@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-27T06:18:20.645Z",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Sulafat",
+  "fps": 30,
+  "format": "wav",
+  "totalDurationInSeconds": 6.36,
+  "totalDurationInFrames": 191,
+  "items": [
+    {
+      "id": "mila_greeting_test",
+      "file": "mila_greeting_test.wav",
+      "publicPath": "audio/tts/test/mila_greeting_test.wav",
+      "text": "Halo teman-teman! Ayo bermain bersama Mila dan Bobo!",
+      "styleHint": "hangat, ceria lembut, tersenyum, artikulasi sangat jelas, tempo agak lambat ramah balita",
+      "durationInSeconds": 6.36,
+      "durationInFrames": 191
+    }
+  ]
+}

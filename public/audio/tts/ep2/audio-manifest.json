@@ -1,0 +1,227 @@
+{
+  "generatedAt": "2026-12-27T10:54:25.524Z",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Sulafat",
+  "fps": 30,
+  "format": "wav",
+  "totalDurationInSeconds": 171.23,
+  "totalDurationInFrames": 5146,
+  "items": [
+    {
+      "id": "ep2_01",
+      "file": "ep2_01.wav",
+      "publicPath": "audio/tts/ep2/ep2_01.wav",
+      "text": "Halo teman-teman! Hari ini Mila dan Bobo bermain di taman.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.37,
+      "durationInFrames": 222
+    },
+    {
+      "id": "ep2_02",
+      "file": "ep2_02.wav",
+      "publicPath": "audio/tts/ep2/ep2_02.wav",
+      "text": "Oh, lihat! Empat bola warna Bobo menggelinding pergi!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 5.36,
+      "durationInFrames": 161
+    },
+    {
+      "id": "ep2_03",
+      "file": "ep2_03.wav",
+      "publicPath": "audio/tts/ep2/ep2_03.wav",
+      "text": "Jangan sedih ya, Bobo. Ayo bantu Bobo mencari bolanya bersama teman-teman!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.07,
+      "durationInFrames": 183
+    },
+    {
+      "id": "ep2_04",
+      "file": "ep2_04.wav",
+      "publicPath": "audio/tts/ep2/ep2_04.wav",
+      "text": "Pertama, kita cari bola merah! Ada ember biru dan apel merah.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.14,
+      "durationInFrames": 215
+    },
+    {
+      "id": "ep2_05",
+      "file": "ep2_05.wav",
+      "publicPath": "audio/tts/ep2/ep2_05.wav",
+      "text": "Bobo mengintip balik ember biru... eh, kosong! Di mana ya bola merahnya?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 9.01,
+      "durationInFrames": 271
+    },
+    {
+      "id": "ep2_06",
+      "file": "ep2_06.wav",
+      "publicPath": "audio/tts/ep2/ep2_06.wav",
+      "text": "Di balik apel merah! Benar sekali! Ini bola warna... merah!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.15,
+      "durationInFrames": 215
+    },
+    {
+      "id": "ep2_07",
+      "file": "ep2_07.wav",
+      "publicPath": "audio/tts/ep2/ep2_07.wav",
+      "text": "Yey! Bobo senang sekali menemukan bola merah!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 4.63,
+      "durationInFrames": 139
+    },
+    {
+      "id": "ep2_08",
+      "file": "ep2_08.wav",
+      "publicPath": "audio/tts/ep2/ep2_08.wav",
+      "text": "Sekarang kita cari bola kuning! Ada bebek kuning dan semak hijau.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.35,
+      "durationInFrames": 221
+    },
+    {
+      "id": "ep2_09",
+      "file": "ep2_09.wav",
+      "publicPath": "audio/tts/ep2/ep2_09.wav",
+      "text": "Bobo mencari di balik semak hijau... hmm, kosong! Di mana ya bola kuningnya?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 9,
+      "durationInFrames": 270
+    },
+    {
+      "id": "ep2_10",
+      "file": "ep2_10.wav",
+      "publicPath": "audio/tts/ep2/ep2_10.wav",
+      "text": "Di balik bebek kuning! Hebat! Ini bola warna... kuning!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.76,
+      "durationInFrames": 233
+    },
+    {
+      "id": "ep2_11",
+      "file": "ep2_11.wav",
+      "publicPath": "audio/tts/ep2/ep2_11.wav",
+      "text": "Hore! Dua bola sudah ketemu! Bobo melompat gembira!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.26,
+      "durationInFrames": 218
+    },
+    {
+      "id": "ep2_12",
+      "file": "ep2_12.wav",
+      "publicPath": "audio/tts/ep2/ep2_12.wav",
+      "text": "Lanjut yuk! Kita cari bola biru! Ada apel merah dan ember biru.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 8.12,
+      "durationInFrames": 244
+    },
+    {
+      "id": "ep2_13",
+      "file": "ep2_13.wav",
+      "publicPath": "audio/tts/ep2/ep2_13.wav",
+      "text": "Eh, Bobo mengintip balik apel merah... kosong lagi! Di mana ya bola birunya?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 8.69,
+      "durationInFrames": 261
+    },
+    {
+      "id": "ep2_14",
+      "file": "ep2_14.wav",
+      "publicPath": "audio/tts/ep2/ep2_14.wav",
+      "text": "Di balik ember biru! Pintar sekali! Ini bola warna... biru!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 8.83,
+      "durationInFrames": 265
+    },
+    {
+      "id": "ep2_15",
+      "file": "ep2_15.wav",
+      "publicPath": "audio/tts/ep2/ep2_15.wav",
+      "text": "Asyik! Bola biru kembali! Tepuk tangan untuk Bobo!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 5.59,
+      "durationInFrames": 168
+    },
+    {
+      "id": "ep2_16",
+      "file": "ep2_16.wav",
+      "publicPath": "audio/tts/ep2/ep2_16.wav",
+      "text": "Tinggal satu lagi! Kita cari bola hijau! Ada bebek kuning dan semak hijau.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 9.34,
+      "durationInFrames": 281
+    },
+    {
+      "id": "ep2_17",
+      "file": "ep2_17.wav",
+      "publicPath": "audio/tts/ep2/ep2_17.wav",
+      "text": "Bobo melihat ke balik bebek kuning... bukan di situ! Di mana ya bola hijaunya?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 8.63,
+      "durationInFrames": 259
+    },
+    {
+      "id": "ep2_18",
+      "file": "ep2_18.wav",
+      "publicPath": "audio/tts/ep2/ep2_18.wav",
+      "text": "Di balik semak hijau! Betul! Ini bola warna... hijau!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 8.03,
+      "durationInFrames": 241
+    },
+    {
+      "id": "ep2_19",
+      "file": "ep2_19.wav",
+      "publicPath": "audio/tts/ep2/ep2_19.wav",
+      "text": "Yey! Semua bola warna Bobo sudah ditemukan!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 4.21,
+      "durationInFrames": 127
+    },
+    {
+      "id": "ep2_20",
+      "file": "ep2_20.wav",
+      "publicPath": "audio/tts/ep2/ep2_20.wav",
+      "text": "Ayo kita sebutkan bersama warnanya! Ada merah, kuning, biru, dan hijau.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 9.94,
+      "durationInFrames": 299
+    },
+    {
+      "id": "ep2_21",
+      "file": "ep2_21.wav",
+      "publicPath": "audio/tts/ep2/ep2_21.wav",
+      "text": "Tebakan terakhir ya... coba tunjuk, mana bola warna merah?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.69,
+      "durationInFrames": 201
+    },
+    {
+      "id": "ep2_22",
+      "file": "ep2_22.wav",
+      "publicPath": "audio/tts/ep2/ep2_22.wav",
+      "text": "Benar! Ini bola merah! Hebat sekali teman-teman!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 5.16,
+      "durationInFrames": 155
+    },
+    {
+      "id": "ep2_23",
+      "file": "ep2_23.wav",
+      "publicPath": "audio/tts/ep2/ep2_23.wav",
+      "text": "Terima kasih ya sudah membantu Bobo menemukan semua bolanya!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 5,
+      "durationInFrames": 150
+    },
+    {
+      "id": "ep2_24",
+      "file": "ep2_24.wav",
+      "publicPath": "audio/tts/ep2/ep2_24.wav",
+      "text": "Sampai jumpa di permainan berikutnya! Dadah!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 4.9,
+      "durationInFrames": 147
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "episode": "test",
+  "outputDir": "public/audio/tts/test",
+  "voice": "Sulafat",
+  "lines": [
+    {
+      "id": "mila_greeting_test",
+      "text": "Halo teman-teman! Ayo bermain bersama Mila dan Bobo!",
+      "styleHint": "hangat, ceria lembut, tersenyum, artikulasi sangat jelas, tempo agak lambat ramah balita"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Balok Kayu Bertekstur">
+<ellipse cx="160" cy="256" rx="116" ry="16" fill="#E6DBC8" opacity="0.7"/>
+    <rect x="44" y="96" width="232" height="148" rx="28" fill="#D9C3AC" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 68 134 Q 140 122 252 136" fill="none" stroke="#BFA082" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 68 172 Q 168 186 252 168" fill="none" stroke="#BFA082" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 68 210 Q 152 198 252 212" fill="none" stroke="#BFA082" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="134" cy="172" rx="20" ry="11" fill="none" stroke="#BFA082" stroke-width="5"/>
+</svg>

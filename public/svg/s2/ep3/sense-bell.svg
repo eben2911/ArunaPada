@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Lonceng Pastel">
+<path d="M 64 134 Q 44 166 64 198" fill="none" stroke="#9CC5E3" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 256 134 Q 276 166 256 198" fill="none" stroke="#9CC5E3" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="160" cy="70" r="18" fill="#F6A992" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 160 84 C 106 84, 92 146, 86 208 L 72 228 Q 70 238 82 238 L 238 238 Q 250 238 248 228 L 234 208 C 228 146, 214 84, 160 84 Z" fill="#FFE08A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 114 146 Q 118 112 144 104" fill="none" stroke="#FFF8EE" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+    <circle cx="160" cy="248" r="20" fill="#F6A992" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

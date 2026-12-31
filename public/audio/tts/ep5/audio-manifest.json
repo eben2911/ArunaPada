@@ -1,0 +1,227 @@
+{
+  "generatedAt": "2026-12-28T09:53:33.990Z",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Sulafat",
+  "fps": 30,
+  "format": "wav",
+  "totalDurationInSeconds": 189.36,
+  "totalDurationInFrames": 5691,
+  "items": [
+    {
+      "id": "ep5_01",
+      "file": "ep5_01.wav",
+      "publicPath": "audio/tts/ep5/ep5_01.wav",
+      "text": "Halo teman-teman! Hari ini Mila dan Bobo bermain di ruang bermain.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.24,
+      "durationInFrames": 218
+    },
+    {
+      "id": "ep5_02",
+      "file": "ep5_02.wav",
+      "publicPath": "audio/tts/ep5/ep5_02.wav",
+      "text": "Lihat, Bobo punya balon warna pastel yang bulat dan menggemaskan!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.25,
+      "durationInFrames": 188
+    },
+    {
+      "id": "ep5_03",
+      "file": "ep5_03.wav",
+      "publicPath": "audio/tts/ep5/ep5_03.wav",
+      "text": "Hari ini kita akan mengenal macam-macam perasaan bersama Bobo ya!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.96,
+      "durationInFrames": 209
+    },
+    {
+      "id": "ep5_04",
+      "file": "ep5_04.wav",
+      "publicPath": "audio/tts/ep5/ep5_04.wav",
+      "text": "Lihat wajah Bobo saat bermain balon! Matanya berbinar dan bibirnya tersenyum lebar.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 9.03,
+      "durationInFrames": 271
+    },
+    {
+      "id": "ep5_05",
+      "file": "ep5_05.wav",
+      "publicPath": "audio/tts/ep5/ep5_05.wav",
+      "text": "Wah, menurut teman-teman, bagaimana perasaan Bobo sekarang?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 4.92,
+      "durationInFrames": 148
+    },
+    {
+      "id": "ep5_06",
+      "file": "ep5_06.wav",
+      "publicPath": "audio/tts/ep5/ep5_06.wav",
+      "text": "Senang! Benar sekali! Bobo merasa sangat... senang!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.4,
+      "durationInFrames": 222
+    },
+    {
+      "id": "ep5_07",
+      "file": "ep5_07.wav",
+      "publicPath": "audio/tts/ep5/ep5_07.wav",
+      "text": "Ayo tersenyum lebar seperti Bobo! Hihi, senyum teman-teman manis sekali!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 7.41,
+      "durationInFrames": 223
+    },
+    {
+      "id": "ep5_08",
+      "file": "ep5_08.wav",
+      "publicPath": "audio/tts/ep5/ep5_08.wav",
+      "text": "Wah, balonnya memantul makin tinggi... hati-hati, Bobo!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.91,
+      "durationInFrames": 208
+    },
+    {
+      "id": "ep5_09",
+      "file": "ep5_09.wav",
+      "publicPath": "audio/tts/ep5/ep5_09.wav",
+      "text": "Pop! Oh, balonnya meletus! Lihat mata Bobo terbuka lebar. Apa yang Bobo rasakan ya?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 9.31,
+      "durationInFrames": 280
+    },
+    {
+      "id": "ep5_10",
+      "file": "ep5_10.wav",
+      "publicPath": "audio/tts/ep5/ep5_10.wav",
+      "text": "Kaget! Betul! Suara balon meletus membuat Bobo... kaget!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.86,
+      "durationInFrames": 206
+    },
+    {
+      "id": "ep5_11",
+      "file": "ep5_11.wav",
+      "publicPath": "audio/tts/ep5/ep5_11.wav",
+      "text": "Tidak apa-apa, Bobo. Suaranya sudah hilang, Mila ada di sini ya.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.11,
+      "durationInFrames": 184
+    },
+    {
+      "id": "ep5_12",
+      "file": "ep5_12.wav",
+      "publicPath": "audio/tts/ep5/ep5_12.wav",
+      "text": "Oh, lihat... sekarang bahu Bobo turun dan wajahnya murung melihat balonnya.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia; intonasi lebih lembut, penuh empati, dan menenangkan",
+      "durationInSeconds": 9.22,
+      "durationInFrames": 277
+    },
+    {
+      "id": "ep5_13",
+      "file": "ep5_13.wav",
+      "publicPath": "audio/tts/ep5/ep5_13.wav",
+      "text": "Hmm, kenapa ya Bobo murung? Apa perasaan Bobo sekarang?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia; intonasi lebih lembut, penuh empati, dan menenangkan",
+      "durationInSeconds": 6.33,
+      "durationInFrames": 190
+    },
+    {
+      "id": "ep5_14",
+      "file": "ep5_14.wav",
+      "publicPath": "audio/tts/ep5/ep5_14.wav",
+      "text": "Sedih! Benar sekali! Bobo merasa... sedih karena balonnya meletus.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia; intonasi lebih lembut, penuh empati, dan menenangkan",
+      "durationInSeconds": 9.8,
+      "durationInFrames": 294
+    },
+    {
+      "id": "ep5_15",
+      "file": "ep5_15.wav",
+      "publicPath": "audio/tts/ep5/ep5_15.wav",
+      "text": "Tidak apa-apa kalau merasa sedih, Bobo. Ayo kita bantu Bobo merasa lebih baik!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia; intonasi lebih lembut, penuh empati, dan menenangkan",
+      "durationInSeconds": 7.88,
+      "durationInFrames": 237
+    },
+    {
+      "id": "ep5_16",
+      "file": "ep5_16.wav",
+      "publicPath": "audio/tts/ep5/ep5_16.wav",
+      "text": "Kalau sedang sedih atau kaget, kita bisa menarik napas pelan bersama!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia; intonasi lebih lembut, tenang, pelan, dan menenangkan",
+      "durationInSeconds": 8.16,
+      "durationInFrames": 245
+    },
+    {
+      "id": "ep5_17",
+      "file": "ep5_17.wav",
+      "publicPath": "audio/tts/ep5/ep5_17.wav",
+      "text": "Ayo ikuti lingkaran ini bersama Bobo... tarik napas pelan... lalu hembuskan...",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia; intonasi sangat lembut, pelan, berjeda halus, dan menenangkan",
+      "durationInSeconds": 11.42,
+      "durationInFrames": 343
+    },
+    {
+      "id": "ep5_18",
+      "file": "ep5_18.wav",
+      "publicPath": "audio/tts/ep5/ep5_18.wav",
+      "text": "Wah, sekarang hati Bobo terasa... tenang! Lihat, ada gelembung sabun yang indah!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 10.59,
+      "durationInFrames": 318
+    },
+    {
+      "id": "ep5_19",
+      "file": "ep5_19.wav",
+      "publicPath": "audio/tts/ep5/ep5_19.wav",
+      "text": "Yey! Bobo tersenyum dan tertawa lagi bermain gelembung sabun!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.12,
+      "durationInFrames": 184
+    },
+    {
+      "id": "ep5_20",
+      "file": "ep5_20.wav",
+      "publicPath": "audio/tts/ep5/ep5_20.wav",
+      "text": "Hari ini kita mengenal empat perasaan! Ada senang, kaget, sedih, dan tenang.",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 12.98,
+      "durationInFrames": 390
+    },
+    {
+      "id": "ep5_21",
+      "file": "ep5_21.wav",
+      "publicPath": "audio/tts/ep5/ep5_21.wav",
+      "text": "Tebakan terakhir ya... coba tunjuk, mana wajah Bobo yang sedang senang?",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.48,
+      "durationInFrames": 195
+    },
+    {
+      "id": "ep5_22",
+      "file": "ep5_22.wav",
+      "publicPath": "audio/tts/ep5/ep5_22.wav",
+      "text": "Benar! Itu wajah senang! Tepuk tangan untuk teman-teman yang hebat!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.87,
+      "durationInFrames": 207
+    },
+    {
+      "id": "ep5_23",
+      "file": "ep5_23.wav",
+      "publicPath": "audio/tts/ep5/ep5_23.wav",
+      "text": "Semua perasaan itu wajar ya, teman-teman. Terima kasih sudah menemani Bobo hari ini!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 6.72,
+      "durationInFrames": 202
+    },
+    {
+      "id": "ep5_24",
+      "file": "ep5_24.wav",
+      "publicPath": "audio/tts/ep5/ep5_24.wav",
+      "text": "Sampai jumpa di petualangan berikutnya bersama Mila dan Bobo! Dadah!",
+      "styleHint": "suara kakak perempuan ramah balita, ceria tapi lembut, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia",
+      "durationInSeconds": 8.39,
+      "durationInFrames": 252
+    }
+  ]
+}

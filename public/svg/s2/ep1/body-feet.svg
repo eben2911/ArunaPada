@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Sepasang Kaki dan Sepatu Pastel">
+<ellipse cx="160" cy="264" rx="126" ry="20" fill="#E6DBC8" opacity="0.7"/>
+    <g transform="translate(98, 178) rotate(-8)">
+      <rect x="-20" y="-92" width="40" height="96" rx="20" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="-17" y="-26" width="34" height="36" rx="6" fill="#FFF8EE"/>
+      <line x1="-18" y1="-26" x2="18" y2="-26" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="4" cy="36" rx="46" ry="28" fill="#FFE08A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M -26 42 Q 4 50 38 40" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(222, 178) rotate(8)">
+      <rect x="-20" y="-92" width="40" height="96" rx="20" fill="#F4D7C0" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="-17" y="-26" width="34" height="36" rx="6" fill="#FFF8EE"/>
+      <line x1="-18" y1="-26" x2="18" y2="-26" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="-4" cy="36" rx="46" ry="28" fill="#FFE08A" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M -38 40 Q -4 50 26 42" fill="none" stroke="#5C4742" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+</svg>

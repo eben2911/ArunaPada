@@ -1,0 +1,285 @@
+{
+  "episodeId": "S2E5-WarnaBentukNyata",
+  "slug": "s2e5",
+  "title": "Warna & Bentuk Nyata",
+  "subtitle": "Season 2 • Episode 5 • Warna & Bentuk",
+  "fps": 30,
+  "targetDurationSec": 180,
+  "totalDurationSec": 180,
+  "totalDurationInFrames": 5400,
+  "outroStartSec": 155.8,
+  "voice": "Sulafat",
+  "mixedTrackPublicPath": "audio/mixed/s2/s2e5-mix.mp3",
+  "bgmTrack": "audio/bgm/bgm_playful_soft.mp3",
+  "outroBgmTrack": "audio/bgm/bgm_calm_outro.mp3",
+  "hasFinalTts": false,
+  "segments": [
+    {
+      "id": "s2e5_01",
+      "segmentKey": "intro_1",
+      "section": "intro",
+      "topicIndex": -1,
+      "text": "Halo teman-teman! Hari ini Mila dan Bobo menemukan bentuk warna-warni di sekitar kita.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 0.8,
+      "estimatedDurationSec": 7,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2,
+      "ttsPublicPath": "audio/tts/s2/s2e5/s2e5_01.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.4,
+          "volumeScale": 0.7
+        }
+      ]
+    },
+    {
+      "id": "s2e5_02",
+      "segmentKey": "intro_2",
+      "section": "intro",
+      "topicIndex": -1,
+      "text": "Setiap bentuk bisa berubah menjadi benda nyata! Ayo kita tebak pelan-pelan bersama Bobo ya!",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 9.8,
+      "estimatedDurationSec": 8.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e5/s2e5_02.wav",
+      "sfxCues": []
+    },
+    {
+      "id": "s2e5_03",
+      "segmentKey": "circle_1",
+      "section": "learn",
+      "topicIndex": 0,
+      "text": "Pertama, lihat bentuk bulat ini... lingkaran kuning! Benda apa ya di dinding rumah yang berbentuk lingkaran?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 21.3,
+      "estimatedDurationSec": 12,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e5/s2e5_03.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.75
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 9.5,
+          "volumeScale": 0.7
+        }
+      ]
+    },
+    {
+      "id": "s2e5_04",
+      "segmentKey": "circle_2",
+      "section": "learn",
+      "topicIndex": 0,
+      "text": "Ting! Jam dinding! Benar sekali! Lingkaran kuning berubah menjadi jam dinding yang bulat berdetak pelan.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 36.3,
+      "estimatedDurationSec": 12,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e5/s2e5_04.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s2e5_05",
+      "segmentKey": "square_1",
+      "section": "learn",
+      "topicIndex": 1,
+      "text": "Kedua, ada bentuk empat sisi sama panjang... persegi biru! Benda empuk apa ya di ruang tamu yang berbentuk persegi?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 51.3,
+      "estimatedDurationSec": 12,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e5/s2e5_05.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.75
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 9.5,
+          "volumeScale": 0.7
+        }
+      ]
+    },
+    {
+      "id": "s2e5_06",
+      "segmentKey": "square_2",
+      "section": "learn",
+      "topicIndex": 1,
+      "text": "Wah, bantal sofa! Hebat! Persegi biru berubah menjadi bantal sofa yang lembut dan nyaman untuk dipeluk.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 66.3,
+      "estimatedDurationSec": 12,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e5/s2e5_06.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s2e5_07",
+      "segmentKey": "triangle_1",
+      "section": "learn",
+      "topicIndex": 2,
+      "text": "Ketiga, bentuk dengan tiga sudut... segitiga merah! Buah manis dan segar apa ya yang potongannya berbentuk segitiga?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 81.3,
+      "estimatedDurationSec": 12,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e5/s2e5_07.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.75
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 9.5,
+          "volumeScale": 0.7
+        }
+      ]
+    },
+    {
+      "id": "s2e5_08",
+      "segmentKey": "triangle_2",
+      "section": "learn",
+      "topicIndex": 2,
+      "text": "Potongan semangka! Pintar sekali! Segitiga merah berubah menjadi potongan semangka manis kesukaan Bobo.",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 96.3,
+      "estimatedDurationSec": 12,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e5/s2e5_08.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s2e5_09",
+      "segmentKey": "rect_1",
+      "section": "learn",
+      "topicIndex": 3,
+      "text": "Keempat, ada bentuk persegi panjang hijau! Benda apa ya yang sering kita baca bersama sebelum tidur?",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 111.3,
+      "estimatedDurationSec": 12,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e5/s2e5_09.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_pop.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.75
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_hmm.mp3",
+          "offsetSec": 9.5,
+          "volumeScale": 0.7
+        }
+      ]
+    },
+    {
+      "id": "s2e5_10",
+      "segmentKey": "rect_2",
+      "section": "learn",
+      "topicIndex": 3,
+      "text": "Buku cerita! Betul sekali! Persegi panjang hijau berubah menjadi buku cerita yang penuh gambar lucu!",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 126.3,
+      "estimatedDurationSec": 12,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e5/s2e5_10.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.2,
+          "volumeScale": 0.85
+        },
+        {
+          "file": "audio/sfx/sfx_bobo_boing.mp3",
+          "offsetSec": 5.5,
+          "volumeScale": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s2e5_11",
+      "segmentKey": "review_1",
+      "section": "review",
+      "topicIndex": 99,
+      "text": "Wah, hari ini kita belajar lingkaran jam dinding, persegi bantal sofa, segitiga semangka, dan persegi panjang buku cerita!",
+      "styleHint": "suara kakak perempuan ramah balita, hangat, tenang, tempo agak lambat, artikulasi sangat jelas dalam bahasa Indonesia, low-stimulation",
+      "startSec": 141.3,
+      "estimatedDurationSec": 11.5,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3,
+      "ttsPublicPath": "audio/tts/s2/s2e5/s2e5_11.wav",
+      "sfxCues": [
+        {
+          "file": "audio/sfx/sfx_sparkle_correct.mp3",
+          "offsetSec": 0.3,
+          "volumeScale": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s2e5_12",
+      "segmentKey": "outro_1",
+      "section": "outro",
+      "topicIndex": 99,
+      "text": "Teman-teman hebat sekali hari ini! Terima kasih sudah belajar bersama Mila dan Bobo di Season 2.",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, cocok untuk anak di bawah 4 tahun",
+      "startSec": 155.8,
+      "estimatedDurationSec": 8,
+      "actualDurationSec": null,
+      "pauseAfterSec": 2,
+      "ttsPublicPath": "audio/tts/s2/s2e5/s2e5_12.wav",
+      "sfxCues": []
+    },
+    {
+      "id": "s2e5_13",
+      "segmentKey": "outro_2",
+      "section": "outro",
+      "topicIndex": 99,
+      "text": "Sampai jumpa di langkah fajar berikutnya bersama Aruna Pada! Dadah!",
+      "styleHint": "suara kakak perempuan sangat lembut, pelan, menenangkan, artikulasi jernih dalam bahasa Indonesia, cocok untuk anak di bawah 4 tahun",
+      "startSec": 165.8,
+      "estimatedDurationSec": 6,
+      "actualDurationSec": null,
+      "pauseAfterSec": 3.5,
+      "ttsPublicPath": "audio/tts/s2/s2e5/s2e5_13.wav",
+      "sfxCues": []
+    }
+  ]
+}

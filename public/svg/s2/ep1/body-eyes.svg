@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Sepasang Mata Ramah">
+<rect x="24" y="54" width="272" height="212" rx="48" fill="#FFF8EE" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="108" cy="166" rx="44" ry="48" fill="#FFFFFF" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="212" cy="166" rx="44" ry="48" fill="#FFFFFF" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="112" cy="168" r="24" fill="#5C4742"/>
+    <circle cx="216" cy="168" r="24" fill="#5C4742"/>
+    <circle cx="104" cy="158" r="9" fill="#FFFFFF"/>
+    <circle cx="208" cy="158" r="9" fill="#FFFFFF"/>
+    <circle cx="122" cy="178" r="4" fill="#FFFFFF"/>
+    <circle cx="226" cy="178" r="4" fill="#FFFFFF"/>
+    <path d="M 76 106 Q 108 92 140 106" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 180 106 Q 212 92 244 106" fill="none" stroke="#5C4742" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
